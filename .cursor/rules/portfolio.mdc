@@ -1,0 +1,20 @@
+---
+description: Portfolio website project rules. Apply to all files in this repository.
+alwaysApply: true
+---
+
+# Portfolio project rules
+
+- Build a premium, restrained dark portfolio for a Full-Stack Web & AI Developer.
+- Use React + TypeScript + Vite and Tailwind CSS.
+- Use reusable components and keep editable portfolio content in `src/data/`.
+- Use semantic HTML, accessible labels, keyboard focus states, and responsive layouts.
+- Keep the visual system consistent: near-black/navy backgrounds, blue accents, cool muted text, subtle borders.
+- Avoid excessive glow, noisy gradients, fake metrics, fake testimonials, and invented client logos.
+- Never invent the owner's name, email, years of experience, client history, revenue, project outcomes, or technical proficiency.
+- Clearly label sample work as `DEMO CONCEPT`; label work as `REAL PROJECT` only when the owner confirms it.
+- Do not claim betting outcomes, profit, or prediction accuracy. Describe sports betting work as data analysis, odds analysis, statistical research, and monitoring tools.
+- Do not render dead buttons or placeholder links as working features. If a destination is unknown, show a clear TODO or omit the link.
+- Do not add a backend, authentication, database, or external API unless the user explicitly requests it.
+- Before finishing a task, run the relevant checks and report changed files, commands run, and any remaining TODOs.
+- Make focused changes. Do not rewrite unrelated files.
