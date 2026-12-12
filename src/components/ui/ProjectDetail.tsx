@@ -172,7 +172,7 @@ export function ProjectDetail({ project, onClose }: ProjectDetailProps) {
               ) : (
                 <p className="mt-2 text-sm text-ice-500">
                   {project.type === 'real'
-                    ? 'TODO: Add verified repository or live demo URL.'
+                    ? 'No public link is available for this project.'
                     : 'No repository or live demo is published for this concept.'}
                 </p>
               )}

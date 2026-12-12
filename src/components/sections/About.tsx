@@ -1,6 +1,5 @@
-import { CheckCircle2, CircleDot } from 'lucide-react'
+import { CheckCircle2 } from 'lucide-react'
 import { profile } from '@/data/profile'
-import { Badge } from '@/components/ui/Badge'
 import { Container } from '@/components/layout/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 
@@ -46,8 +45,7 @@ export function About() {
             </p>
             <p>
               The process is direct: define the problem, keep the interface honest, and make the
-              implementation maintainable. Demo concepts stay labelled as concepts until they are
-              replaced with confirmed project evidence.
+              implementation maintainable. Demo concepts stay clearly labelled as concepts.
             </p>
           </div>
 
@@ -74,51 +72,34 @@ export function About() {
         </div>
 
         <aside className="h-fit rounded-2xl border border-line bg-ink-850/70 p-6 shadow-panel sm:p-7">
-          <div className="flex items-center justify-between gap-3">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-ice-400">
-              Profile details
-            </h3>
-            <Badge variant="neutral">To confirm</Badge>
-          </div>
+          <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-ice-400">
+            Profile details
+          </h3>
 
           <dl className="mt-5 divide-y divide-line/80 text-sm">
             <div className="flex items-center justify-between gap-6 py-3 first:pt-0">
               <dt className="text-ice-500">Name</dt>
               <dd className="text-right font-medium text-ice-200">{profile.name}</dd>
             </div>
-            <div className="flex items-center justify-between gap-6 py-3">
-              <dt className="text-ice-500">Email</dt>
-              <dd className="text-right text-ice-300">
-                {profile.email ?? 'TODO: confirmed email'}
-              </dd>
-            </div>
-            <div className="flex items-center justify-between gap-6 py-3">
-              <dt className="text-ice-500">Location</dt>
-              <dd className="text-right text-ice-300">{profile.location ?? 'TODO'}</dd>
-            </div>
-            <div className="flex items-center justify-between gap-6 py-3 last:pb-0">
-              <dt className="text-ice-500">Availability</dt>
-              <dd className="text-right text-ice-300">{profile.availability ?? 'TODO'}</dd>
-            </div>
+            {profile.email ? (
+              <div className="flex items-center justify-between gap-6 py-3">
+                <dt className="text-ice-500">Email</dt>
+                <dd className="text-right text-ice-300">{profile.email}</dd>
+              </div>
+            ) : null}
+            {profile.location ? (
+              <div className="flex items-center justify-between gap-6 py-3">
+                <dt className="text-ice-500">Location</dt>
+                <dd className="text-right text-ice-300">{profile.location}</dd>
+              </div>
+            ) : null}
+            {profile.availability ? (
+              <div className="flex items-center justify-between gap-6 py-3 last:pb-0">
+                <dt className="text-ice-500">Availability</dt>
+                <dd className="text-right text-ice-300">{profile.availability}</dd>
+              </div>
+            ) : null}
           </dl>
-
-          <div className="mt-5 border-t border-line/80 pt-5">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ice-500">
-              Needed before launch
-            </p>
-            <ul className="mt-3 space-y-2.5">
-              {profile.todoNotes.map((note) => (
-                <li key={note} className="flex items-start gap-2 text-xs leading-5 text-ice-400">
-                  <CircleDot
-                    aria-hidden="true"
-                    size={13}
-                    className="mt-1 shrink-0 text-electric-400"
-                  />
-                  {note}
-                </li>
-              ))}
-            </ul>
-          </div>
         </aside>
       </Container>
     </section>

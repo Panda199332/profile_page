@@ -74,7 +74,6 @@ export function Hero() {
             <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-ice-400">
               Profile snapshot
             </h2>
-            <Badge variant="neutral">TODO</Badge>
           </div>
 
           <dl className="mt-6 divide-y divide-line/80">
@@ -90,24 +89,28 @@ export function Hero() {
                 {profile.role}
               </dd>
             </div>
-            <div className="flex items-start justify-between gap-6 py-3">
-              <dt className="text-sm text-ice-500">Email</dt>
-              <dd className="max-w-[60%] text-right text-sm text-ice-300">
-                {profile.email ?? 'TODO: confirmed email'}
-              </dd>
-            </div>
-            <div className="flex items-start justify-between gap-6 py-3">
-              <dt className="text-sm text-ice-500">Availability</dt>
-              <dd className="max-w-[60%] text-right text-sm text-ice-300">
-                {profile.availability ?? 'TODO'}
-              </dd>
-            </div>
-            <div className="flex items-start justify-between gap-6 py-3 last:pb-0">
-              <dt className="text-sm text-ice-500">Location</dt>
-              <dd className="max-w-[60%] text-right text-sm text-ice-300">
-                {profile.location ?? 'TODO'}
-              </dd>
-            </div>
+            {profile.email ? (
+              <div className="flex items-start justify-between gap-6 py-3">
+                <dt className="text-sm text-ice-500">Email</dt>
+                <dd className="max-w-[60%] text-right text-sm text-ice-300">{profile.email}</dd>
+              </div>
+            ) : null}
+            {profile.availability ? (
+              <div className="flex items-start justify-between gap-6 py-3">
+                <dt className="text-sm text-ice-500">Availability</dt>
+                <dd className="max-w-[60%] text-right text-sm text-ice-300">
+                  {profile.availability}
+                </dd>
+              </div>
+            ) : null}
+            {profile.location ? (
+              <div className="flex items-start justify-between gap-6 py-3 last:pb-0">
+                <dt className="text-sm text-ice-500">Location</dt>
+                <dd className="max-w-[60%] text-right text-sm text-ice-300">
+                  {profile.location}
+                </dd>
+              </div>
+            ) : null}
           </dl>
 
           <div className="mt-6 border-t border-line/80 pt-5">
@@ -126,14 +129,6 @@ export function Hero() {
               ))}
             </ul>
           </div>
-
-          <p className="mt-5 text-xs leading-5 text-ice-500">
-            Replace the placeholder profile details in{' '}
-            <code className="rounded bg-white/5 px-1.5 py-0.5 font-mono text-[11px] text-ice-300">
-              src/data/profile.ts
-            </code>{' '}
-            before launch.
-          </p>
         </aside>
       </Container>
     </section>

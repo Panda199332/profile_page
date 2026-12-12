@@ -34,13 +34,6 @@ export interface Service {
   href?: string
 }
 
-export interface SkillGroup {
-  title: string
-  description: string
-  items: string[]
-  isPlaceholder: boolean
-}
-
 export interface SocialLink {
   label: string
   url: string
@@ -55,5 +48,4 @@ export interface Profile {
   location: string | null
   availability: string | null
   socials: SocialLink[]
-  todoNotes: string[]
 }

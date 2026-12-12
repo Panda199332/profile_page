@@ -1,4 +1,5 @@
 import { profile } from '@/data/profile'
+import { cn } from '@/lib/cn'
 import { Container } from '@/components/layout/Container'
 
 const footerLinks = [
@@ -14,10 +15,17 @@ const footerLinks = [
 const currentYear = new Date().getFullYear()
 
 export function Footer() {
+  const hasSocials = profile.socials.length > 0
+
   return (
     <footer className="border-t border-line/70 bg-ink-900/60">
       <Container className="py-14">
-        <div className="grid gap-10 md:grid-cols-[1.4fr_0.8fr_0.8fr]">
+        <div
+          className={cn(
+            'grid gap-10',
+            hasSocials ? 'md:grid-cols-[1.4fr_0.8fr_0.8fr]' : 'md:grid-cols-[1.6fr_0.9fr]',
+          )}
+        >
           <div>
             <div className="flex items-center gap-3">
               <span
@@ -32,9 +40,6 @@ export function Footer() {
               AI development and sports betting systems, alongside full-stack web engineering,
               API integrations, odds analysis, and custom automation. Demo concepts are clearly
               labelled.
-            </p>
-            <p className="mt-4 text-xs leading-5 text-ice-500">
-              Profile details remain TODO placeholders until confirmed by the site owner.
             </p>
           </div>
 
@@ -56,11 +61,11 @@ export function Footer() {
             </ul>
           </nav>
 
-          <div>
-            <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-ice-500">
-              Connect
-            </h2>
-            {profile.socials.length > 0 ? (
+          {hasSocials ? (
+            <div>
+              <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-ice-500">
+                Connect
+              </h2>
               <ul className="mt-4 space-y-2.5">
                 {profile.socials.map((social) => (
                   <li key={social.label}>
@@ -75,17 +80,8 @@ export function Footer() {
                   </li>
                 ))}
               </ul>
-            ) : (
-              <ul className="mt-4 space-y-2.5 text-sm text-ice-500">
-                <li>TODO: GitHub URL</li>
-                <li>TODO: LinkedIn URL</li>
-                <li>TODO: Upwork URL</li>
-              </ul>
-            )}
-            <p className="mt-4 text-xs leading-5 text-ice-500">
-              No social links are rendered until verified URLs are provided.
-            </p>
-          </div>
+            </div>
+          ) : null}
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-line/70 pt-6 text-xs text-ice-500 sm:flex-row sm:items-center sm:justify-between">

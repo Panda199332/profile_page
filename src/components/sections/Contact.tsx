@@ -1,4 +1,4 @@
-import { Check, ExternalLink, Mail, ShieldCheck } from 'lucide-react'
+import { Check, ExternalLink, Mail } from 'lucide-react'
 import { profile } from '@/data/profile'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
@@ -10,8 +10,6 @@ const briefItems = [
   'Timeline and any deadlines',
   'Budget range or engagement type',
 ]
-
-const todoChannels = ['GitHub', 'LinkedIn', 'Upwork']
 
 export function Contact() {
   return (
@@ -41,30 +39,22 @@ export function Contact() {
                 </Button>
               </div>
             ) : (
-              <div className="rounded-xl border border-dashed border-line-strong bg-ink-900/50 p-5">
-                <div className="flex items-start gap-3">
-                  <Mail aria-hidden="true" size={18} className="mt-0.5 shrink-0 text-ice-500" />
-                  <div>
-                    <p className="text-sm font-medium text-ice-200">
-                      TODO: Add a confirmed professional email
-                    </p>
-                    <p className="mt-1.5 text-xs leading-5 text-ice-500">
-                      No email link is rendered until a confirmed address is added to{' '}
-                      <code className="rounded bg-white/5 px-1.5 py-0.5 font-mono text-[11px] text-ice-300">
-                        src/data/profile.ts
-                      </code>
-                      .
-                    </p>
-                  </div>
+              <div className="flex items-start gap-3">
+                <Mail aria-hidden="true" size={18} className="mt-0.5 shrink-0 text-electric-400" />
+                <div>
+                  <p className="text-sm font-medium text-ice-200">Email</p>
+                  <p className="mt-1.5 text-xs leading-5 text-ice-500">
+                    Direct contact details are being finalized.
+                  </p>
                 </div>
               </div>
             )}
 
-            <div className="mt-6 border-t border-line/80 pt-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ice-500">
-                Profiles
-              </p>
-              {profile.socials.length > 0 ? (
+            {profile.socials.length > 0 ? (
+              <div className="mt-6 border-t border-line/80 pt-5">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ice-500">
+                  Profiles
+                </p>
                 <ul className="mt-3 space-y-2">
                   {profile.socials.map((social) => (
                     <li key={social.label}>
@@ -80,24 +70,9 @@ export function Contact() {
                     </li>
                   ))}
                 </ul>
-              ) : (
-                <ul className="mt-3 space-y-2 text-sm text-ice-500">
-                  {todoChannels.map((channel) => (
-                    <li key={channel} className="flex items-center gap-2">
-                      <ExternalLink aria-hidden="true" size={14} className="text-ice-500" />
-                      {channel}: TODO — add a verified URL
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
+              </div>
+            ) : null}
           </div>
-
-          <p className="mt-5 flex items-start gap-2 text-xs leading-5 text-ice-500">
-            <ShieldCheck aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-electric-400" />
-            A contact form is intentionally not included. Without a configured backend, a form
-            should not pretend to submit or show a fake success message.
-          </p>
         </div>
 
         <aside className="h-fit rounded-2xl border border-line bg-ink-850/70 p-6 shadow-panel sm:p-7">
@@ -119,9 +94,8 @@ export function Contact() {
 
           <div className="mt-6 rounded-xl border border-line bg-ink-900/60 p-4">
             <p className="text-xs leading-5 text-ice-500">
-              Current contact fields are placeholders. Final channels will appear here only after
-              the site owner confirms them. Sports betting work is approached as software, odds
-              analysis, research, and automation.
+              Sports betting work is approached as software, odds analysis, research, and
+              automation.
             </p>
           </div>
         </aside>

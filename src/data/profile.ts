@@ -11,11 +11,4 @@ export const profile: Profile = {
   location: 'Thessaloniki, Greece',
   availability: null,
   socials: [],
-  todoNotes: [
-    'Replace the display name with your confirmed name or professional brand.',
-    'Add a confirmed professional email address before launch.',
-    'Add verified GitHub, LinkedIn, and Upwork profile URLs.',
-    'Confirm every skill and service listed before publishing.',
-    'Confirm which sports, markets, and data sources can be named publicly.',
-  ],
 }
