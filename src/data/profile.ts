@@ -1,7 +1,7 @@
 import type { Profile } from '@/types/portfolio'
 
 export const profile: Profile = {
-  name: 'TODO: Your Name',
+  name: 'Panos',
   role: 'Full-Stack Web & AI Developer',
   positioning:
     'Full-stack web development · AI integration & automation · sports data analysis · custom bots · IT systems',
