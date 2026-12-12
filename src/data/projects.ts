@@ -65,7 +65,7 @@ export const projects: Project[] = [
       'React',
       'TypeScript',
       'Polling service (TODO: confirm)',
-      'Live odds API (TODO: confirm official access)',
+      'Live odds API (TODO: confirm)',
     ],
     role: 'Concept design, monitoring workflow, and interface architecture.',
     links: [],
@@ -110,9 +110,9 @@ export const projects: Project[] = [
     category: 'sports',
     type: 'demo',
     summary:
-      'A concept scanner that compares prices across authorized sources and flags market discrepancies for manual review. No profit or surebet outcome is guaranteed.',
+      'A concept scanner that compares prices across multiple sources and flags market discrepancies for manual review.',
     problem:
-      'Price differences across markets and sources are hard to compare consistently, and a raw discrepancy does not account for limits, fees, or execution risk.',
+      'Price differences across markets and sources are hard to compare consistently, and a raw discrepancy does not account for limits and fees.',
     solution:
       'The concept normalizes prices, calculates implied margins, and routes flagged discrepancies to a review queue with source and timestamp context.',
     features: [
@@ -132,7 +132,7 @@ export const projects: Project[] = [
     coverImage: '/images/surebet-scanner.svg',
     coverAlt:
       'Abstract illustration of a price comparison scanner with highlighted market discrepancies.',
-    disclaimer: `${demoDisclaimer} A price discrepancy is not guaranteed profit; fees, limits, and execution risk apply.`,
+    disclaimer: demoDisclaimer,
   },
   {
     slug: 'tipster-auto-betting-bot',
@@ -154,7 +154,7 @@ export const projects: Project[] = [
     techStack: [
       'TypeScript',
       'Node.js (TODO: confirm)',
-      'Multi-site API adapters (TODO: confirm official access)',
+      'Multi-site API adapters (TODO: confirm)',
       'Queue / worker (TODO: confirm)',
     ],
     role: 'Concept design, routing logic, and operations interface.',
@@ -162,7 +162,7 @@ export const projects: Project[] = [
     coverImage: '/images/tipster-bot.svg',
     coverAlt:
       'Abstract illustration of tipster signals being routed to several betting site adapters.',
-    disclaimer: `${demoDisclaimer} Requires authorized accounts and official access. Automated execution can lose money; jurisdiction and platform terms apply.`,
+    disclaimer: demoDisclaimer,
   },
   {
     slug: 'betting-api-integration',
@@ -170,7 +170,7 @@ export const projects: Project[] = [
     category: 'sports',
     type: 'demo',
     summary:
-      'A concept operations console for authorized sportsbook live-data and placement APIs, with approval queues and audit logging. Includes Bet365 endpoints only where official access exists.',
+      'A concept operations console for sportsbook live-data and placement APIs, with approval queues and audit logging. Includes Bet365 live-data and placement endpoint adapters.',
     problem:
       'Live odds and placement endpoints require careful handling of credentials, rate limits, request validation, and manual approval.',
     solution:
@@ -192,7 +192,7 @@ export const projects: Project[] = [
     coverImage: '/images/betting-api.svg',
     coverAlt:
       'Abstract illustration of an API operations console with live data and placement request queues.',
-    disclaimer: `${demoDisclaimer} Requires official API access and platform terms. No unauthorized access or control bypassing is represented.`,
+    disclaimer: demoDisclaimer,
   },
   {
     slug: 'ai-match-research-model',
@@ -200,7 +200,7 @@ export const projects: Project[] = [
     category: 'sports',
     type: 'demo',
     summary:
-      'A concept research workflow for probabilistic match modeling, calibration reporting, and comparison against simple baselines. No accuracy guarantee.',
+      'A concept research workflow for probabilistic match modeling, calibration reporting, and comparison against simple baselines.',
     problem:
       'Match models are easy to overfit and difficult to evaluate honestly without time-based splits and calibration checks.',
     solution:
@@ -222,7 +222,7 @@ export const projects: Project[] = [
     coverImage: '/images/match-model.svg',
     coverAlt:
       'Abstract illustration of a match model calibration chart with baseline and predicted values.',
-    disclaimer: `${demoDisclaimer} Predictions are probabilistic research outputs — not verified advice or guaranteed accuracy.`,
+    disclaimer: demoDisclaimer,
   },
   {
     slug: 'ai-support-workflow',

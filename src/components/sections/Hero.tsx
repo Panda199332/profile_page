@@ -62,8 +62,7 @@ export function Hero() {
 
           <p className="mt-7 flex items-start gap-2 text-xs leading-5 text-ice-500">
             <ShieldCheck aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-electric-400" />
-            Work is explicitly labelled REAL PROJECT or DEMO CONCEPT. No results, revenue, or
-            client claims are invented.
+            Every project is clearly labelled REAL PROJECT or DEMO CONCEPT.
           </p>
         </div>
 

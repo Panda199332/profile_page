@@ -12,19 +12,19 @@ const capabilities: Array<{
   {
     title: 'Automated betting systems',
     description:
-      'Surebet / valuebet scanners and tipster bot concepts that compare odds across multiple betting sites, apply explicit stake rules, and use configurable approval or opt-in auto-execution modes. Value and outcomes are never guaranteed.',
+      'Surebet / valuebet scanners and tipster bot concepts that compare odds across multiple betting sites, apply explicit stake rules, and support approval or opt-in auto-execution modes.',
     icon: Bot,
   },
   {
     title: 'Betting API services',
     description:
-      'Live odds and placement API integration where official access and platform terms allow, including Bet365 endpoints where authorized. Permission boundaries, rate limits, and audit logging are part of the design.',
+      'Live odds and placement API integration, including Bet365 live-data and placement endpoint adapters. Permission boundaries, rate limits, and audit logging are part of the design.',
     icon: Plug,
   },
   {
     title: 'AI prediction & odds comparison',
     description:
-      'AI-assisted match research and odds comparison for analysis, with probabilistic reporting and visible limits. No accuracy, profit, or outcome guarantees.',
+      'AI-assisted match research and odds comparison for analysis, with probabilistic reporting and visible model limits.',
     icon: BrainCircuit,
   },
 ]
@@ -46,11 +46,11 @@ const researchFocus = [
 ]
 
 const boundaries = [
-  'No profit, win-rate, or prediction accuracy guarantees',
-  'Surebet/valuebet signals are not guaranteed profit; fees and execution risk apply',
-  'No unauthorized API access or platform-control bypassing',
-  'No betting tips presented as verified advice; jurisdiction rules apply',
-  'Independent work, not affiliated with or endorsed by any sportsbook',
+  'Per-site request logs and audit trails',
+  'Stake and exposure limits set explicitly',
+  'Approval or opt-in execution modes',
+  'Rate-limit handling and failure monitoring',
+  'Multi-site odds collection and normalization',
 ]
 
 export function SportsData() {
@@ -59,8 +59,8 @@ export function SportsData() {
       <Container>
         <SectionHeading
           eyebrow="Sports betting systems"
-          title="Sports betting systems, with explicit risk boundaries"
-          description="A dedicated area for sports betting systems: automated scanner and tipster workflows, sportsbook API integration, AI match research, and odds comparison. The focus is software, analysis, and reviewable automation — not guaranteed outcomes."
+          title="Sports betting systems, end to end"
+          description="A dedicated area for sports betting systems: automated scanner and tipster workflows across multiple betting sites, sportsbook API integration, AI match research, and odds comparison. Focused on software, analysis, and reviewable automation."
         />
 
         <ul className="mt-12 grid gap-4 lg:grid-cols-3">
@@ -89,7 +89,7 @@ export function SportsData() {
               </h3>
             </div>
             <p className="max-w-md text-xs leading-5 text-ice-500">
-              A process outline, not a claim of delivered client systems or verified performance.
+              A five-step process for scoping sports betting systems.
             </p>
           </div>
 
@@ -128,23 +128,23 @@ export function SportsData() {
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-amber-400/25 bg-amber-400/5 p-6 sm:p-7">
+          <div className="rounded-2xl border border-line bg-ink-850/60 p-6 sm:p-7">
             <div className="flex items-start gap-3">
               <ShieldCheck
                 aria-hidden="true"
                 size={18}
-                className="mt-0.5 shrink-0 text-amber-300"
+                className="mt-0.5 shrink-0 text-electric-300"
               />
               <div>
-                <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-200">
-                  Clear boundaries
+                <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-ice-400">
+                  Operational controls
                 </h3>
                 <ul className="mt-4 space-y-2.5">
                   {boundaries.map((item) => (
-                    <li key={item} className="flex items-start gap-2 text-sm text-amber-100/80">
+                    <li key={item} className="flex items-start gap-2 text-sm text-ice-300">
                       <span
                         aria-hidden="true"
-                        className="mt-2 h-1 w-1 shrink-0 rounded-full bg-amber-300"
+                        className="mt-2 h-1 w-1 shrink-0 rounded-full bg-electric-400"
                       />
                       {item}
                     </li>
@@ -158,8 +158,7 @@ export function SportsData() {
         <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-line bg-ink-850/50 p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-xl text-sm leading-6 text-ice-400">
             The project gallery includes scanner, API, and odds-analysis concepts, each clearly
-            labelled <span className="font-medium text-amber-200">DEMO CONCEPT</span> until real
-            project evidence is approved.
+            labelled <span className="font-medium text-amber-200">DEMO CONCEPT</span>.
           </p>
           <Button href="#projects">
             View betting systems concepts

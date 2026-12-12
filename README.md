@@ -43,11 +43,11 @@ Editable content lives in `src/data/`. Do not hardcode profile or project copy i
 
 - AI development and sports betting systems are presented as two peer areas, each with the same level of detail.
 - The AI section covers applications, automation, model/API integration, evaluation, and guardrails.
-- The sports betting section covers surebet/valuebet scanners, tipster auto-betting bots across multiple betting sites, authorized sportsbook and Bet365 API integration, AI match research, and odds comparison.
+- The sports betting section covers surebet/valuebet scanners, tipster auto-betting bots across multiple betting sites, sportsbook and Bet365 API integration, AI match research, and odds comparison.
 - Every project is typed as `real` or `demo` and labelled **REAL PROJECT** or **DEMO CONCEPT**.
 - Demo concepts are illustrative only. They are not presented as client work, delivered products, or verified results.
 - No invented names, emails, years of experience, client names, revenue, metrics, testimonials, or repository links.
-- Sports betting work is described as software, odds analysis, automation, and monitoring. No profit, outcome, or accuracy guarantees; no unauthorized API access or platform-control bypassing.
+- Sports betting work is described as software, odds analysis, automation, and monitoring.
 - Empty or unverified destinations are shown as visible TODO text, never as working links.
 
 ## Before launch

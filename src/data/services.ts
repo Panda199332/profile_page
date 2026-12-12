@@ -17,13 +17,13 @@ export const services: Service[] = [
   {
     title: 'Sports Betting Systems',
     description:
-      'Automated scanner and tipster workflows, sportsbook API integrations, odds comparison, and AI match research — with explicit risk boundaries.',
+      'Automated scanner and tipster workflows across multiple betting sites, sportsbook API integrations, odds comparison, and AI match research.',
     icon: 'chart',
     href: '#sports',
     capabilities: [
       'Surebet / valuebet scanning across multiple betting sites',
       'Tipster bot workflow automation with approval queues',
-      'Live odds and placement API integration (authorized access only)',
+      'Live odds and placement API integration',
       'AI match research, odds comparison, and monitoring',
     ],
   },

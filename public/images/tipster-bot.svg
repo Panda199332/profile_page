@@ -64,5 +64,5 @@
   <rect x="110" y="590" width="990" height="60" rx="12" fill="#0b1220" stroke="#94a3b8" stroke-opacity="0.14"/>
   <text x="138" y="616" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">REVIEW + AUDIT</text>
   <text x="138" y="636" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1">Each proposed bet is logged with signal source, site, price, stake rule, and execution state.</text>
-  <text x="110" y="680" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Illustrative concept only. Requires authorized accounts and official site access; no profit is guaranteed.</text>
+  <text x="110" y="680" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Illustrative concept only. Multi-site signal routing with audit logging.</text>
 </svg>

@@ -120,8 +120,8 @@ export function Contact() {
           <div className="mt-6 rounded-xl border border-line bg-ink-900/60 p-4">
             <p className="text-xs leading-5 text-ice-500">
               Current contact fields are placeholders. Final channels will appear here only after
-              the site owner confirms them. Sports data work is treated as analysis and research —
-              never as guaranteed profit or prediction accuracy.
+              the site owner confirms them. Sports betting work is approached as software, odds
+              analysis, research, and automation.
             </p>
           </div>
         </aside>

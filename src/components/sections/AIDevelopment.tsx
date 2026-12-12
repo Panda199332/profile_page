@@ -52,10 +52,11 @@ const applicationAreas = [
 ]
 
 const boundaries = [
-  'No claims of model accuracy or autonomous correctness',
-  'Human review required for sensitive or irreversible actions',
-  'No client data used or published without permission',
-  'API cost, rate limits, and failure modes made explicit',
+  'Human review for sensitive or irreversible actions',
+  'Source citations and explicit fallback paths',
+  'API cost and rate-limit tracking',
+  'Permissioned data access and retention rules',
+  'Versioned evaluation notes and model changes',
 ]
 
 export function AIDevelopment() {
@@ -94,8 +95,7 @@ export function AIDevelopment() {
               </h3>
             </div>
             <p className="max-w-md text-xs leading-5 text-ice-500">
-              A process outline, not a claim of delivered client systems or verified model
-              performance.
+              A five-step process for scoping AI delivery work.
             </p>
           </div>
 
@@ -143,7 +143,7 @@ export function AIDevelopment() {
               />
               <div>
                 <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-ice-400">
-                  Clear boundaries
+                  Delivery controls
                 </h3>
                 <ul className="mt-4 space-y-2.5">
                   {boundaries.map((item) => (
@@ -164,8 +164,7 @@ export function AIDevelopment() {
         <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-line bg-ink-850/50 p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-xl text-sm leading-6 text-ice-400">
             The project gallery includes an AI support workflow concept, labelled{' '}
-            <span className="font-medium text-amber-200">DEMO CONCEPT</span> until real project
-            evidence is approved.
+            <span className="font-medium text-amber-200">DEMO CONCEPT</span>.
           </p>
           <Button href="#projects">
             View AI concepts

@@ -65,8 +65,7 @@ export function Skills() {
             <div>
               <p className="text-sm font-medium text-ice-100">This site is built with</p>
               <p className="mt-1 text-xs leading-5 text-ice-500">
-                A factual note about this portfolio&rsquo;s own stack — not a claim about client
-                work.
+                A factual note about this portfolio&rsquo;s own stack.
               </p>
             </div>
           </div>
