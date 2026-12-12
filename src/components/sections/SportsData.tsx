@@ -12,7 +12,7 @@ const capabilities: Array<{
   {
     title: 'Automated betting systems',
     description:
-      'Surebet / valuebet scanner and tipster workflow concepts, with price-discrepancy review, routing, and manual approval queues. Value and outcomes are never guaranteed.',
+      'Surebet / valuebet scanners and tipster bot concepts that compare odds across multiple betting sites, apply explicit stake rules, and use configurable approval or opt-in auto-execution modes. Value and outcomes are never guaranteed.',
     icon: Bot,
   },
   {
@@ -38,8 +38,8 @@ const workflow = [
 ]
 
 const researchFocus = [
-  'Surebet / valuebet price-discrepancy review',
-  'Tipster workflow automation',
+  'Surebet / valuebet price-discrepancy review across multiple sportsbooks',
+  'Tipster signal ingestion and bot automation across betting sites',
   'Sportsbook live data and placement API integration',
   'AI match research and calibration reporting',
   'Odds comparison and line-movement monitoring',

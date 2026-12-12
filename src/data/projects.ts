@@ -135,6 +135,36 @@ export const projects: Project[] = [
     disclaimer: `${demoDisclaimer} A price discrepancy is not guaranteed profit; fees, limits, and execution risk apply.`,
   },
   {
+    slug: 'tipster-auto-betting-bot',
+    title: 'Tipster Auto-Betting Bot',
+    category: 'sports',
+    type: 'demo',
+    summary:
+      'A concept bot that ingests tipster signals and routes proposed bets across multiple betting sites with explicit stake rules and configurable execution modes.',
+    problem:
+      'Tipster signals arrive in different formats, and preparing and executing the same bet across multiple betting sites is repetitive and error-prone.',
+    solution:
+      'The concept normalizes signals, applies stake and risk rules, prepares requests for multiple sportsbook adapters, and supports approval or opt-in auto-execution under hard limits.',
+    features: [
+      'Multi-site signal and odds collection concept',
+      'Stake and risk rule engine',
+      'Approval and opt-in auto-execution modes',
+      'Per-site request logs and failure handling',
+    ],
+    techStack: [
+      'TypeScript',
+      'Node.js (TODO: confirm)',
+      'Multi-site API adapters (TODO: confirm official access)',
+      'Queue / worker (TODO: confirm)',
+    ],
+    role: 'Concept design, routing logic, and operations interface.',
+    links: [],
+    coverImage: '/images/tipster-bot.svg',
+    coverAlt:
+      'Abstract illustration of tipster signals being routed to several betting site adapters.',
+    disclaimer: `${demoDisclaimer} Requires authorized accounts and official access. Automated execution can lose money; jurisdiction and platform terms apply.`,
+  },
+  {
     slug: 'betting-api-integration',
     title: 'Betting API Integration Console',
     category: 'sports',

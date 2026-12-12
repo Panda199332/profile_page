@@ -21,10 +21,10 @@ export const services: Service[] = [
     icon: 'chart',
     href: '#sports',
     capabilities: [
-      'Surebet / valuebet and tipster automation concepts',
+      'Surebet / valuebet scanning across multiple betting sites',
+      'Tipster bot workflow automation with approval queues',
       'Live odds and placement API integration (authorized access only)',
-      'AI match research and odds comparison',
-      'Monitoring, logging, and manual review queues',
+      'AI match research, odds comparison, and monitoring',
     ],
   },
   {
