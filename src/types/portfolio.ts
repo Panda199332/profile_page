@@ -1,6 +1,6 @@
 export type ProjectType = 'real' | 'demo'
 
-export type ProjectCategory = 'web' | 'ai' | 'data' | 'bots'
+export type ProjectCategory = 'web' | 'ai' | 'sports' | 'bots'
 
 export interface ProjectLink {
   label: string

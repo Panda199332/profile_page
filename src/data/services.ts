@@ -26,15 +26,15 @@ export const services: Service[] = [
     ],
   },
   {
-    title: 'Sports Data & Odds Analysis',
+    title: 'Sports Betting Data & Odds Analysis',
     description:
-      'Statistical research, odds analysis, and monitoring tools for sports data. No profit, outcome, or accuracy guarantees.',
+      'Sports betting data research, odds analysis, line-movement review, and monitoring tools. No profit, outcome, or accuracy guarantees.',
     icon: 'chart',
     capabilities: [
-      'Odds and line-movement analysis',
-      'Data normalization and visualization',
-      'Monitoring and alerting concepts',
-      'Research-focused reporting',
+      'Odds snapshots and market comparison',
+      'Line and price movement analysis',
+      'Data normalization and quality checks',
+      'Monitoring dashboards and alert concepts',
     ],
   },
   {

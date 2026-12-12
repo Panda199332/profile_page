@@ -3,15 +3,15 @@ import type { Project, ProjectCategory } from '@/types/portfolio'
 export const projectCategoryLabels: Record<ProjectCategory, string> = {
   web: 'Web Development',
   ai: 'AI & Automation',
-  data: 'Data & Analytics',
+  sports: 'Sports Data & Odds',
   bots: 'Bots & Systems',
 }
 
 export const projectCategoryOptions: Array<{ value: ProjectCategory | 'all'; label: string }> = [
   { value: 'all', label: 'All work' },
+  { value: 'sports', label: 'Sports Data' },
   { value: 'web', label: 'Web Development' },
   { value: 'ai', label: 'AI & Automation' },
-  { value: 'data', label: 'Data & Analytics' },
   { value: 'bots', label: 'Bots & Systems' },
 ]
 
@@ -22,7 +22,7 @@ export const projects: Project[] = [
   {
     slug: 'odds-analytics-dashboard',
     title: 'Odds Analytics Dashboard',
-    category: 'data',
+    category: 'sports',
     type: 'demo',
     summary:
       'A concept interface for reviewing odds snapshots, visualizing line movement, and organizing market research.',
@@ -42,6 +42,66 @@ export const projects: Project[] = [
     coverImage: '/images/odds-dashboard.svg',
     coverAlt:
       'Abstract illustration of a dark analytics dashboard with a blue line chart and data grid.',
+    disclaimer: demoDisclaimer,
+  },
+  {
+    slug: 'in-play-odds-monitor',
+    title: 'In-Play Odds Monitor',
+    category: 'sports',
+    type: 'demo',
+    summary:
+      'A concept monitoring console that tracks in-play odds changes and queues notable moves for human review.',
+    problem:
+      'In-play prices move quickly, making it difficult to notice and compare meaningful changes across several events at once.',
+    solution:
+      'The concept polls snapshot sources on a fixed interval, normalizes the results, and highlights changes that cross configurable review thresholds.',
+    features: [
+      'Snapshot polling and deduplication concept',
+      'Threshold-based change highlighting',
+      'Multi-event watchlist',
+      'Review queue with timestamps',
+    ],
+    techStack: [
+      'React',
+      'TypeScript',
+      'Polling service (TODO: confirm)',
+      'Local data store (TODO: confirm)',
+    ],
+    role: 'Concept design, monitoring workflow, and interface architecture.',
+    links: [],
+    coverImage: '/images/in-play-monitor.svg',
+    coverAlt:
+      'Abstract illustration of an odds monitoring console with a moving line and alert markers.',
+    disclaimer: demoDisclaimer,
+  },
+  {
+    slug: 'odds-data-normalization',
+    title: 'Odds Data Normalization Pipeline',
+    category: 'sports',
+    type: 'demo',
+    summary:
+      'A concept pipeline for turning differently formatted odds exports into a consistent, validated research dataset.',
+    problem:
+      'Odds data from multiple sources uses different team, market, and price formats, which makes comparison error-prone.',
+    solution:
+      'The concept maps each source to a shared schema, validates required fields, and records rejected rows with reasons for review.',
+    features: [
+      'Source adapter mapping concept',
+      'Shared schema and validation rules',
+      'Rejected-row report',
+      'Import audit log',
+    ],
+    techStack: [
+      'TypeScript',
+      'Node.js (TODO: confirm)',
+      'Schema validation (TODO: confirm)',
+      'CSV / JSON import',
+    ],
+    role: 'Concept design, schema mapping, and data-flow planning.',
+    links: [],
+    coverImage: '/images/odds-pipeline.svg',
+    coverAlt:
+      'Abstract illustration of odds records moving through normalization and validation stages.',
     disclaimer: demoDisclaimer,
   },
   {

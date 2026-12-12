@@ -7,7 +7,7 @@ import { Container } from '@/components/layout/Container'
 const focusAreas = [
   { label: 'Web applications', icon: Code },
   { label: 'AI automation', icon: BrainCircuit },
-  { label: 'Data analysis', icon: BarChart3 },
+  { label: 'Sports odds analysis', icon: BarChart3 },
   { label: 'Custom bots', icon: Bot },
 ]
 
@@ -34,12 +34,12 @@ export function Hero() {
       <Container className="grid items-center gap-14 py-20 sm:py-24 lg:grid-cols-[1.12fr_0.88fr] lg:py-28">
         <div>
           <Badge variant="accent" className="mb-6">
-            Full-stack web &amp; AI development
+            Full-stack web, AI &amp; sports data
           </Badge>
 
           <h1 className="text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ice-100 sm:text-5xl lg:text-6xl">
             Web products,{' '}
-            <span className="text-electric-400">AI workflows</span>, and data tools.
+            <span className="text-electric-400">AI workflows</span>, and sports data tools.
           </h1>
 
           <p className="mt-6 max-w-xl text-pretty text-base leading-7 text-ice-400 sm:text-lg">
@@ -51,8 +51,8 @@ export function Hero() {
               View project concepts
               <ArrowRight aria-hidden="true" size={18} />
             </Button>
-            <Button href="#contact" variant="secondary" size="lg">
-              Start a conversation
+            <Button href="#sports" variant="secondary" size="lg">
+              Sports data work
             </Button>
           </div>
 

@@ -29,7 +29,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: 'Data & Analytics',
-    description: 'Data preparation, analysis, and visualization tooling.',
+    description: 'Sports odds research, data preparation, visualization, and monitoring tooling.',
     items: [],
     isPlaceholder: true,
   },

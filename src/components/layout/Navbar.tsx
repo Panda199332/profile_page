@@ -10,6 +10,7 @@ const navLinks = [
   { label: 'Home', href: '#home', id: 'home' },
   { label: 'About', href: '#about', id: 'about' },
   { label: 'Services', href: '#services', id: 'services' },
+  { label: 'Sports', href: '#sports', id: 'sports' },
   { label: 'Skills', href: '#skills', id: 'skills' },
   { label: 'Projects', href: '#projects', id: 'projects' },
 ] as const
@@ -56,7 +57,7 @@ export function Navbar() {
             </span>
           </a>
 
-          <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
+          <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
             {navLinks.map((link) => {
               const isActive = activeSection === link.id
               return (
@@ -78,13 +79,13 @@ export function Navbar() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <div className="hidden md:block">
+            <div className="hidden lg:block">
               <Button href="#contact">Contact</Button>
             </div>
             <button
               type="button"
               onClick={() => setMenuOpen((open) => !open)}
-              className="grid h-10 w-10 place-items-center rounded-lg border border-line-strong bg-ink-800/70 text-ice-200 transition-colors hover:border-electric-400/60 hover:text-white md:hidden"
+              className="grid h-10 w-10 place-items-center rounded-lg border border-line-strong bg-ink-800/70 text-ice-200 transition-colors hover:border-electric-400/60 hover:text-white lg:hidden"
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation"
               aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
@@ -96,7 +97,7 @@ export function Navbar() {
 
         <div
           id="mobile-navigation"
-          className={cn('md:hidden', menuOpen ? 'block pb-5' : 'hidden')}
+          className={cn('lg:hidden', menuOpen ? 'block pb-5' : 'hidden')}
         >
           <nav aria-label="Mobile" className="flex flex-col gap-1 border-t border-line/70 pt-4">
             {navLinks.map((link) => {

@@ -25,7 +25,7 @@
   <text x="120" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="600" fill="#f1f5f9">Web products,</text>
   <text x="120" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="600" fill="#60a5fa">AI workflows,</text>
   <text x="120" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="600" fill="#f1f5f9">and data tools.</text>
-  <text x="122" y="430" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#94a3b8">Full-stack web · AI integration · sports data analysis · custom bots</text>
+  <text x="122" y="430" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94a3b8">Full-stack web · AI integration · sports betting data &amp; odds analysis · custom bots</text>
   <rect x="120" y="470" width="190" height="48" rx="24" fill="#3b82f6"/>
   <text x="152" y="500" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff">View projects</text>
   <rect x="330" y="470" width="170" height="48" rx="24" fill="none" stroke="#94a3b8" stroke-opacity="0.35"/>

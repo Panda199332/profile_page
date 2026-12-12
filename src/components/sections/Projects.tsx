@@ -28,7 +28,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="Featured projects"
           title="Project concepts, clearly labelled"
-          description="Every entry in this gallery is an illustrative demo concept until real project descriptions, screenshots, and links are supplied and approved."
+          description="Every entry in this gallery is an illustrative demo concept until real project descriptions, screenshots, and links are supplied and approved. Sports data concepts focus on odds analysis and monitoring, not predictions."
         />
 
         <div className="mt-8 flex flex-col gap-4">

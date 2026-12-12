@@ -26,7 +26,7 @@ npm run typecheck # TypeScript project check
 src/
 ├─ components/
 │  ├─ layout/    # Container, Navbar, Footer
-│  ├─ sections/  # Hero, About, Services, Skills, Projects, Contact
+│  ├─ sections/  # Hero, About, Services, SportsData, Skills, Projects, Contact
 │  └─ ui/        # Button, Badge, SectionHeading, ProjectCard, ProjectDetail
 ├─ data/         # profile, services, skills, projects
 ├─ hooks/        # active-section scroll spy
@@ -41,6 +41,7 @@ Editable content lives in `src/data/`. Do not hardcode profile or project copy i
 
 ## Content policy
 
+- A dedicated sports betting data section covers odds analysis, line-movement review, data normalization, and monitoring concepts.
 - Every project is typed as `real` or `demo` and labelled **REAL PROJECT** or **DEMO CONCEPT**.
 - Demo concepts are illustrative only. They are not presented as client work, delivered products, or verified results.
 - No invented names, emails, years of experience, client names, revenue, metrics, testimonials, or repository links.
