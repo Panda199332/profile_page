@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react'
-import { ArrowRight, Bot, BrainCircuit, Check, Plug, ShieldCheck } from 'lucide-react'
+import { Activity, ArrowRight, Bot, BrainCircuit, Check, ShieldCheck } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
@@ -10,22 +10,22 @@ const capabilities: Array<{
   icon: LucideIcon
 }> = [
   {
-    title: 'Automated betting systems',
+    title: 'AI Sports Prediction & Valuebet Engine',
     description:
-      'Surebet / valuebet scanners and tipster bot concepts that compare odds across multiple betting sites, apply explicit stake rules, and support approval or opt-in auto-execution modes.',
+      'AI-powered sports prediction, probability analysis, valuebet detection, and ROI optimization.',
+    icon: BrainCircuit,
+  },
+  {
+    title: 'Automated Betting Bot for Multiple Bookmakers',
+    description:
+      'Automated betting across multiple bookmakers, with API integrations, odds monitoring, and bet execution.',
     icon: Bot,
   },
   {
-    title: 'Betting API services',
+    title: 'Live Odds Data Collection System',
     description:
-      'Live odds and placement API integration, including Bet365 live-data and placement endpoint adapters. Permission boundaries, rate limits, and audit logging are part of the design.',
-    icon: Plug,
-  },
-  {
-    title: 'AI prediction & odds comparison',
-    description:
-      'AI-assisted match research and odds comparison for analysis, with probabilistic reporting and visible model limits.',
-    icon: BrainCircuit,
+      'Real-time sports odds collection, live data streaming, bookmaker integration, and historical data storage.',
+    icon: Activity,
   },
 ]
 
@@ -38,11 +38,11 @@ const workflow = [
 ]
 
 const researchFocus = [
-  'Surebet / valuebet price-discrepancy review across multiple sportsbooks',
-  'Tipster signal ingestion and bot automation across betting sites',
-  'Sportsbook live data and placement API integration',
-  'AI match research and calibration reporting',
-  'Odds comparison and line-movement monitoring',
+  'AI sports prediction and probability analysis',
+  'Valuebet detection and ROI optimization',
+  'Automated bet execution across multiple bookmakers',
+  'Live odds streaming and bookmaker integrations',
+  'Historical odds storage and monitoring',
 ]
 
 const boundaries = [
@@ -60,19 +60,27 @@ export function SportsData() {
         <SectionHeading
           eyebrow="Sports betting systems"
           title="Sports betting systems, end to end"
-          description="A dedicated area for sports betting systems: automated scanner and tipster workflows across multiple betting sites, sportsbook API integration, AI match research, and odds comparison. Focused on software, analysis, and reviewable automation."
+          description="A dedicated area for sports betting systems: AI prediction and valuebet engines, automated multi-bookmaker betting bots, and live odds data collection. Focused on software, analysis, and automation."
         />
 
         <ul className="mt-12 grid gap-4 lg:grid-cols-3">
-          {capabilities.map((capability) => (
+          {capabilities.map((capability, index) => (
             <li
               key={capability.title}
-              className="rounded-2xl border border-line bg-ink-850/60 p-6 transition-colors hover:border-electric-500/40 sm:p-7"
+              className="relative rounded-2xl border border-line bg-ink-850/60 p-6 transition-colors hover:border-electric-500/40 sm:p-7"
             >
+              <span
+                aria-hidden="true"
+                className="absolute right-6 top-6 font-mono text-xs text-ice-500"
+              >
+                {String(index + 1).padStart(2, '0')}
+              </span>
               <span className="grid h-10 w-10 place-items-center rounded-lg border border-electric-500/25 bg-electric-500/10 text-electric-300">
                 <capability.icon aria-hidden="true" size={18} />
               </span>
-              <h3 className="mt-4 text-base font-semibold text-ice-100">{capability.title}</h3>
+              <h3 className="mt-4 pr-8 text-base font-semibold text-ice-100">
+                {capability.title}
+              </h3>
               <p className="mt-2 text-sm leading-6 text-ice-400">{capability.description}</p>
             </li>
           ))}
@@ -157,8 +165,8 @@ export function SportsData() {
 
         <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-line bg-ink-850/50 p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-xl text-sm leading-6 text-ice-400">
-            The project gallery includes scanner, API, and odds-analysis concepts, each clearly
-            labelled <span className="font-medium text-amber-200">DEMO CONCEPT</span>.
+            The project gallery includes prediction, automation, and live-data concepts, each
+            clearly labelled <span className="font-medium text-amber-200">DEMO CONCEPT</span>.
           </p>
           <Button href="#projects">
             View betting systems concepts

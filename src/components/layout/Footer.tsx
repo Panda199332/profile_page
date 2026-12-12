@@ -37,9 +37,9 @@ export function Footer() {
               <span className="text-sm font-semibold text-ice-100">{profile.name}</span>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-6 text-ice-400">
-              AI development and sports betting systems, alongside full-stack web engineering,
-              API integrations, odds analysis, and custom automation. Demo concepts are clearly
-              labelled.
+              AI development and sports betting systems — prediction and valuebet engines,
+              automated bookmaker bots, live odds data, and API integrations — alongside full-stack
+              web engineering and custom automation.
             </p>
           </div>
 

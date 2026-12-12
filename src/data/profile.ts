@@ -6,7 +6,7 @@ export const profile: Profile = {
   positioning:
     'AI development · sports betting systems · full-stack web · API integrations · odds analysis',
   summary:
-    'I build AI applications and sports betting systems — assistants, automation, odds tools, and API integrations — alongside full-stack web products. Clear interfaces, explicit boundaries, and maintainable code.',
+    'I build AI applications and sports betting systems — prediction and valuebet engines, automated bookmaker bots, live odds data pipelines, and API integrations — alongside full-stack web products. Clear interfaces, explicit boundaries, and maintainable code.',
   email: null,
   location: 'Thessaloniki, Greece',
   availability: null,

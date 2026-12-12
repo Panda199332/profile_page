@@ -40,8 +40,8 @@ export function About() {
           <div className="mt-6 max-w-2xl space-y-4 text-pretty text-base leading-7 text-ice-400">
             <p>
               Each area is presented with scope, constraints, and implementation detail. Sports
-              betting systems are described through software, odds analysis, automation, and
-              monitoring.
+              betting systems are described through prediction, valuebet analysis, automation,
+              live data, and monitoring.
             </p>
             <p>
               The process is direct: define the problem, keep the interface honest, and make the

@@ -94,8 +94,8 @@ export function Contact() {
 
           <div className="mt-6 rounded-xl border border-line bg-ink-900/60 p-4">
             <p className="text-xs leading-5 text-ice-500">
-              Sports betting work is approached as software, odds analysis, research, and
-              automation.
+              Sports betting work is approached through prediction, valuebet analysis, automated
+              betting, live odds data, and research.
             </p>
           </div>
         </aside>
