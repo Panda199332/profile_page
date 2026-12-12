@@ -8,7 +8,7 @@ export const profile: Profile = {
   summary:
     'I design and build web applications, AI-assisted workflows, and data tooling with a focus on clear interfaces, reliable engineering, and maintainable code.',
   email: null,
-  location: null,
+  location: 'Thessaloniki, Greece',
   availability: null,
   socials: [],
   todoNotes: [
