@@ -2,11 +2,11 @@ import type { Profile } from '@/types/portfolio'
 
 export const profile: Profile = {
   name: 'Panos',
-  role: 'Full-Stack Web & AI Developer',
+  role: 'AI & Sports Betting Systems · Full-Stack Web',
   positioning:
-    'Full-stack web development · AI integration & automation · sports betting data & odds analysis · custom bots · IT systems',
+    'AI development · sports betting systems · full-stack web · API integrations · odds analysis',
   summary:
-    'I design and build web applications, AI-assisted workflows, and sports data tools for odds analysis, research, and monitoring — with a focus on clear interfaces, reliable engineering, and maintainable code.',
+    'I build AI applications and sports betting systems — assistants, automation, odds tools, and API integrations — alongside full-stack web products. Clear interfaces, explicit boundaries, and maintainable code.',
   email: null,
   location: 'Thessaloniki, Greece',
   availability: null,

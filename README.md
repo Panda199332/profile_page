@@ -1,6 +1,6 @@
 # Premium Dark Developer Portfolio
 
-A restrained dark portfolio for a full-stack web and AI developer, built with React, TypeScript, Vite, and Tailwind CSS.
+A restrained dark portfolio for AI development and sports betting systems, built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## Stack
 
@@ -26,7 +26,7 @@ npm run typecheck # TypeScript project check
 src/
 ├─ components/
 │  ├─ layout/    # Container, Navbar, Footer
-│  ├─ sections/  # Hero, About, Services, SportsData, Skills, Projects, Contact
+│  ├─ sections/  # Hero, About, Services, AIDevelopment, SportsData, Skills, Projects, Contact
 │  └─ ui/        # Button, Badge, SectionHeading, ProjectCard, ProjectDetail
 ├─ data/         # profile, services, skills, projects
 ├─ hooks/        # active-section scroll spy
@@ -41,11 +41,13 @@ Editable content lives in `src/data/`. Do not hardcode profile or project copy i
 
 ## Content policy
 
-- A dedicated sports betting data section covers odds analysis, line-movement review, data normalization, and monitoring concepts.
+- AI development and sports betting systems are presented as two peer areas, each with the same level of detail.
+- The AI section covers applications, automation, model/API integration, evaluation, and guardrails.
+- The sports betting section covers automated scanner and tipster workflows, authorized sportsbook and Bet365 API integration, AI match research, and odds comparison.
 - Every project is typed as `real` or `demo` and labelled **REAL PROJECT** or **DEMO CONCEPT**.
 - Demo concepts are illustrative only. They are not presented as client work, delivered products, or verified results.
 - No invented names, emails, years of experience, client names, revenue, metrics, testimonials, or repository links.
-- Sports data work is described as statistical research, odds analysis, and monitoring tooling. No profit, outcome, or accuracy guarantees.
+- Sports betting work is described as software, odds analysis, automation, and monitoring. No profit, outcome, or accuracy guarantees; no unauthorized API access or platform-control bypassing.
 - Empty or unverified destinations are shown as visible TODO text, never as working links.
 
 ## Before launch

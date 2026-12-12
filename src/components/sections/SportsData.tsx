@@ -1,13 +1,5 @@
 import type { LucideIcon } from 'lucide-react'
-import {
-  Activity,
-  ArrowRight,
-  BellRing,
-  Check,
-  Database,
-  Scale,
-  ShieldCheck,
-} from 'lucide-react'
+import { ArrowRight, Bot, BrainCircuit, Check, Plug, ShieldCheck } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
@@ -18,52 +10,47 @@ const capabilities: Array<{
   icon: LucideIcon
 }> = [
   {
-    title: 'Odds & market analysis',
+    title: 'Automated betting systems',
     description:
-      'Compare prices and market structure across events using normalized odds snapshots.',
-    icon: Scale,
+      'Surebet / valuebet scanner and tipster workflow concepts, with price-discrepancy review, routing, and manual approval queues. Value and outcomes are never guaranteed.',
+    icon: Bot,
   },
   {
-    title: 'Line movement review',
+    title: 'Betting API services',
     description:
-      'Organize how odds change over time so shifts can be inspected rather than guessed at.',
-    icon: Activity,
+      'Live odds and placement API integration where official access and platform terms allow, including Bet365 endpoints where authorized. Permission boundaries, rate limits, and audit logging are part of the design.',
+    icon: Plug,
   },
   {
-    title: 'Data normalization',
+    title: 'AI prediction & odds comparison',
     description:
-      'Map inconsistent source formats into one schema with validation and an audit trail.',
-    icon: Database,
-  },
-  {
-    title: 'Monitoring & alerts',
-    description:
-      'Dashboards and alert concepts that surface changes and send them to human review.',
-    icon: BellRing,
+      'AI-assisted match research and odds comparison for analysis, with probabilistic reporting and visible limits. No accuracy, profit, or outcome guarantees.',
+    icon: BrainCircuit,
   },
 ]
 
 const workflow = [
-  { title: 'Collect', description: 'Capture odds snapshots on a defined schedule.' },
-  { title: 'Normalize', description: 'Unify teams, markets, and price formats.' },
-  { title: 'Analyze', description: 'Compare markets and study line movement.' },
-  { title: 'Monitor', description: 'Watch for changes that meet review thresholds.' },
-  { title: 'Review', description: 'Keep a human decision step before any action.' },
+  { title: 'Collect', description: 'Capture pre-match and live odds snapshots.' },
+  { title: 'Normalize', description: 'Unify teams, markets, prices, and timestamps.' },
+  { title: 'Compare / model', description: 'Review discrepancies and probabilistic research.' },
+  { title: 'Automate / review', description: 'Route actions to explicit human approval.' },
+  { title: 'Log / monitor', description: 'Keep an audit trail and monitor failures.' },
 ]
 
 const researchFocus = [
-  'Pre-match and in-play odds snapshots',
-  'Market comparison and price structure',
-  'Line and price movement review',
-  'Data quality, gaps, and source consistency',
-  'Monitoring dashboards with review queues',
+  'Surebet / valuebet price-discrepancy review',
+  'Tipster workflow automation',
+  'Sportsbook live data and placement API integration',
+  'AI match research and calibration reporting',
+  'Odds comparison and line-movement monitoring',
 ]
 
 const boundaries = [
   'No profit, win-rate, or prediction accuracy guarantees',
-  'No betting tips, wagering advice, or “sure win” claims',
-  'No invented client results or verified outcome claims',
-  'No live or confidential data published without permission',
+  'Surebet/valuebet signals are not guaranteed profit; fees and execution risk apply',
+  'No unauthorized API access or platform-control bypassing',
+  'No betting tips presented as verified advice; jurisdiction rules apply',
+  'Independent work, not affiliated with or endorsed by any sportsbook',
 ]
 
 export function SportsData() {
@@ -71,16 +58,16 @@ export function SportsData() {
     <section id="sports" className="scroll-mt-20 border-b border-line/50 py-24 sm:py-28">
       <Container>
         <SectionHeading
-          eyebrow="Sports betting data"
-          title="Odds research and monitoring, without guarantees"
-          description="A dedicated area for sports betting data work: organizing odds snapshots, studying line movement, and building monitoring tools for human review. Everything here is described as analysis and software — not prediction or profit."
+          eyebrow="Sports betting systems"
+          title="Sports betting systems, with explicit risk boundaries"
+          description="A dedicated area for sports betting systems: automated scanner and tipster workflows, sportsbook API integration, AI match research, and odds comparison. The focus is software, analysis, and reviewable automation — not guaranteed outcomes."
         />
 
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-12 grid gap-4 lg:grid-cols-3">
           {capabilities.map((capability) => (
             <li
               key={capability.title}
-              className="rounded-2xl border border-line bg-ink-850/60 p-6 transition-colors hover:border-electric-500/40"
+              className="rounded-2xl border border-line bg-ink-850/60 p-6 transition-colors hover:border-electric-500/40 sm:p-7"
             >
               <span className="grid h-10 w-10 place-items-center rounded-lg border border-electric-500/25 bg-electric-500/10 text-electric-300">
                 <capability.icon aria-hidden="true" size={18} />
@@ -95,10 +82,10 @@ export function SportsData() {
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ice-500">
-                Analysis workflow
+                Systems workflow
               </p>
               <h3 className="mt-2 text-xl font-semibold tracking-tight text-ice-100">
-                From raw odds snapshots to a reviewable result
+                From raw odds to a reviewable, logged action
               </h3>
             </div>
             <p className="max-w-md text-xs leading-5 text-ice-500">
@@ -155,7 +142,10 @@ export function SportsData() {
                 <ul className="mt-4 space-y-2.5">
                   {boundaries.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-sm text-amber-100/80">
-                      <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 rounded-full bg-amber-300" />
+                      <span
+                        aria-hidden="true"
+                        className="mt-2 h-1 w-1 shrink-0 rounded-full bg-amber-300"
+                      />
                       {item}
                     </li>
                   ))}
@@ -167,12 +157,12 @@ export function SportsData() {
 
         <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-line bg-ink-850/50 p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-xl text-sm leading-6 text-ice-400">
-            The project gallery below includes odds analysis and monitoring concepts, each clearly
+            The project gallery includes scanner, API, and odds-analysis concepts, each clearly
             labelled <span className="font-medium text-amber-200">DEMO CONCEPT</span> until real
             project evidence is approved.
           </p>
           <Button href="#projects">
-            View odds concepts
+            View betting systems concepts
             <ArrowRight aria-hidden="true" size={16} />
           </Button>
         </div>

@@ -4,7 +4,8 @@ import { Container } from '@/components/layout/Container'
 const footerLinks = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
-  { label: 'Sports Data', href: '#sports' },
+  { label: 'AI Development', href: '#ai' },
+  { label: 'Sports Betting Systems', href: '#sports' },
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
@@ -28,8 +29,9 @@ export function Footer() {
               <span className="text-sm font-semibold text-ice-100">{profile.name}</span>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-6 text-ice-400">
-              Full-stack web development, AI integration, sports betting data and odds analysis,
-              monitoring tools, and custom automation. Demo concepts are clearly labelled.
+              AI development and sports betting systems, alongside full-stack web engineering,
+              API integrations, odds analysis, and custom automation. Demo concepts are clearly
+              labelled.
             </p>
             <p className="mt-4 text-xs leading-5 text-ice-500">
               Profile details remain TODO placeholders until confirmed by the site owner.

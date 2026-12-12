@@ -3,15 +3,15 @@ import type { Project, ProjectCategory } from '@/types/portfolio'
 export const projectCategoryLabels: Record<ProjectCategory, string> = {
   web: 'Web Development',
   ai: 'AI & Automation',
-  sports: 'Sports Data & Odds',
+  sports: 'Sports Betting',
   bots: 'Bots & Systems',
 }
 
 export const projectCategoryOptions: Array<{ value: ProjectCategory | 'all'; label: string }> = [
   { value: 'all', label: 'All work' },
-  { value: 'sports', label: 'Sports Data' },
-  { value: 'web', label: 'Web Development' },
+  { value: 'sports', label: 'Sports Betting' },
   { value: 'ai', label: 'AI & Automation' },
+  { value: 'web', label: 'Web Development' },
   { value: 'bots', label: 'Bots & Systems' },
 ]
 
@@ -65,7 +65,7 @@ export const projects: Project[] = [
       'React',
       'TypeScript',
       'Polling service (TODO: confirm)',
-      'Local data store (TODO: confirm)',
+      'Live odds API (TODO: confirm official access)',
     ],
     role: 'Concept design, monitoring workflow, and interface architecture.',
     links: [],
@@ -103,6 +103,96 @@ export const projects: Project[] = [
     coverAlt:
       'Abstract illustration of odds records moving through normalization and validation stages.',
     disclaimer: demoDisclaimer,
+  },
+  {
+    slug: 'surebet-valuebet-scanner',
+    title: 'Surebet & Valuebet Scanner',
+    category: 'sports',
+    type: 'demo',
+    summary:
+      'A concept scanner that compares prices across authorized sources and flags market discrepancies for manual review. No profit or surebet outcome is guaranteed.',
+    problem:
+      'Price differences across markets and sources are hard to compare consistently, and a raw discrepancy does not account for limits, fees, or execution risk.',
+    solution:
+      'The concept normalizes prices, calculates implied margins, and routes flagged discrepancies to a review queue with source and timestamp context.',
+    features: [
+      'Multi-source price comparison',
+      'Implied margin and discrepancy detection',
+      'Review queue with alert thresholds',
+      'Audit trail for every flag',
+    ],
+    techStack: [
+      'React',
+      'TypeScript',
+      'Normalized odds store (TODO: confirm)',
+      'Background scanner (TODO: confirm)',
+    ],
+    role: 'Concept design, comparison logic, and interface flow.',
+    links: [],
+    coverImage: '/images/surebet-scanner.svg',
+    coverAlt:
+      'Abstract illustration of a price comparison scanner with highlighted market discrepancies.',
+    disclaimer: `${demoDisclaimer} A price discrepancy is not guaranteed profit; fees, limits, and execution risk apply.`,
+  },
+  {
+    slug: 'betting-api-integration',
+    title: 'Betting API Integration Console',
+    category: 'sports',
+    type: 'demo',
+    summary:
+      'A concept operations console for authorized sportsbook live-data and placement APIs, with approval queues and audit logging. Includes Bet365 endpoints only where official access exists.',
+    problem:
+      'Live odds and placement endpoints require careful handling of credentials, rate limits, request validation, and manual approval.',
+    solution:
+      'The concept wraps official API access in an operations console with environment separation, a placement approval queue, structured logs, and failure handling.',
+    features: [
+      'Live odds feed adapter concept',
+      'Placement request queue with approval',
+      'Credential and permission boundaries',
+      'Rate-limit and error monitoring',
+    ],
+    techStack: [
+      'TypeScript',
+      'Official sportsbook API (TODO: confirm access)',
+      'Queue / worker (TODO: confirm)',
+      'Structured logging',
+    ],
+    role: 'Concept design, API workflow mapping, and operations interface.',
+    links: [],
+    coverImage: '/images/betting-api.svg',
+    coverAlt:
+      'Abstract illustration of an API operations console with live data and placement request queues.',
+    disclaimer: `${demoDisclaimer} Requires official API access and platform terms. No unauthorized access or control bypassing is represented.`,
+  },
+  {
+    slug: 'ai-match-research-model',
+    title: 'AI Match Research Model',
+    category: 'sports',
+    type: 'demo',
+    summary:
+      'A concept research workflow for probabilistic match modeling, calibration reporting, and comparison against simple baselines. No accuracy guarantee.',
+    problem:
+      'Match models are easy to overfit and difficult to evaluate honestly without time-based splits and calibration checks.',
+    solution:
+      'The concept defines a feature set, compares against baselines, and reports calibration and error metrics across time-stamped splits.',
+    features: [
+      'Baseline vs. model comparison',
+      'Time-based validation splits',
+      'Calibration and error reporting',
+      'Versioned limitations notes',
+    ],
+    techStack: [
+      'Python (TODO: confirm)',
+      'Notebook workflow (TODO: confirm)',
+      'Evaluation harness (TODO: confirm)',
+      'Statistical reporting',
+    ],
+    role: 'Concept design, evaluation structure, and research reporting.',
+    links: [],
+    coverImage: '/images/match-model.svg',
+    coverAlt:
+      'Abstract illustration of a match model calibration chart with baseline and predicted values.',
+    disclaimer: `${demoDisclaimer} Predictions are probabilistic research outputs — not verified advice or guaranteed accuracy.`,
   },
   {
     slug: 'ai-support-workflow',

@@ -2,6 +2,32 @@ import type { Service } from '@/types/portfolio'
 
 export const services: Service[] = [
   {
+    title: 'AI Development',
+    description:
+      'AI applications, automation workflows, model integration, and evaluation — with human review where it matters.',
+    icon: 'ai',
+    href: '#ai',
+    capabilities: [
+      'AI applications, assistants, and internal tools',
+      'Workflow automation with human review',
+      'Model, retrieval, and tool API integration',
+      'Evaluation, guardrails, and fallback handling',
+    ],
+  },
+  {
+    title: 'Sports Betting Systems',
+    description:
+      'Automated scanner and tipster workflows, sportsbook API integrations, odds comparison, and AI match research — with explicit risk boundaries.',
+    icon: 'chart',
+    href: '#sports',
+    capabilities: [
+      'Surebet / valuebet and tipster automation concepts',
+      'Live odds and placement API integration (authorized access only)',
+      'AI match research and odds comparison',
+      'Monitoring, logging, and manual review queues',
+    ],
+  },
+  {
     title: 'Full-Stack Web Development',
     description:
       'Responsive, accessible web applications built with modern front-end and back-end tooling.',
@@ -14,39 +40,15 @@ export const services: Service[] = [
     ],
   },
   {
-    title: 'AI Integration & Automation',
+    title: 'Custom Bots & API Integrations',
     description:
-      'Practical AI-assisted workflows and integrations designed around clear inputs, guardrails, and reviewable output.',
-    icon: 'ai',
-    capabilities: [
-      'AI-assisted internal tools',
-      'Workflow and task automation',
-      'Prompt and evaluation structure',
-      'Human-in-the-loop review',
-    ],
-  },
-  {
-    title: 'Sports Betting Data & Odds Analysis',
-    description:
-      'Sports betting data research, odds analysis, line-movement review, and monitoring tools. No profit, outcome, or accuracy guarantees.',
-    icon: 'chart',
-    capabilities: [
-      'Odds snapshots and market comparison',
-      'Line and price movement analysis',
-      'Data normalization and quality checks',
-      'Monitoring dashboards and alert concepts',
-    ],
-  },
-  {
-    title: 'Custom Bots & Technical Systems',
-    description:
-      'Purpose-built bots and small systems that automate repetitive work with explicit permissions and clear failure handling.',
+      'Purpose-built bots and integrations that automate repetitive work with explicit permissions and clear failure handling.',
     icon: 'bot',
     capabilities: [
       'Chat and community automation',
+      'Third-party API integrations',
       'Scheduled tasks and notifications',
-      'Permission-aware commands',
-      'Logging and error handling',
+      'Permission-aware commands and logging',
     ],
   },
 ]

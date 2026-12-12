@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Abstract sportsbook API integration console concept illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b16"/>
+      <stop offset="1" stop-color="#0a1526"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#94a3b8" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect x="70" y="70" width="1060" height="610" rx="24" fill="#080e1a" fill-opacity="0.8" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <text x="110" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">BETTING API SERVICES</text>
+  <text x="110" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#f1f5f9">Authorized integration console</text>
+  <rect x="960" y="100" width="140" height="34" rx="17" fill="#f59e0b" fill-opacity="0.1" stroke="#f59e0b" stroke-opacity="0.35"/>
+  <text x="982" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#fbbf24">DEMO CONCEPT</text>
+  <rect x="110" y="210" width="320" height="170" rx="14" fill="#0b1220" stroke="#3b82f6" stroke-opacity="0.32"/>
+  <text x="138" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">LIVE DATA ENDPOINT</text>
+  <text x="138" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e2e8f0">Odds / markets feed</text>
+  <text x="138" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Snapshot polling · normalized</text>
+  <rect x="138" y="312" width="120" height="24" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.3"/>
+  <text x="156" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#93c5fd">Official access</text>
+  <rect x="110" y="400" width="320" height="170" rx="14" fill="#0b1220" stroke="#3b82f6" stroke-opacity="0.32"/>
+  <text x="138" y="434" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">PLACEMENT ENDPOINT</text>
+  <text x="138" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e2e8f0">Manual approval required</text>
+  <text x="138" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Request queue · validation</text>
+  <rect x="138" y="502" width="150" height="24" rx="6" fill="#f59e0b" fill-opacity="0.1" stroke="#f59e0b" stroke-opacity="0.3"/>
+  <text x="156" y="518" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fbbf24">Human sign-off</text>
+  <rect x="470" y="210" width="340" height="360" rx="14" fill="#0b1220" stroke="#94a3b8" stroke-opacity="0.14"/>
+  <text x="498" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">REQUEST QUEUE</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="498" y="264" width="284" height="76" rx="9" fill="#0e1628" stroke="#94a3b8" stroke-opacity="0.12"/>
+    <text x="516" y="292" font-size="13" fill="#e2e8f0">Event A · placement</text>
+    <text x="516" y="312" font-size="11" fill="#fbbf24">Awaiting approval</text>
+    <rect x="498" y="350" width="284" height="76" rx="9" fill="#0e1628" stroke="#94a3b8" stroke-opacity="0.12"/>
+    <text x="516" y="378" font-size="13" fill="#e2e8f0">Event B · live odds</text>
+    <text x="516" y="398" font-size="11" fill="#22d3ee">Feed healthy</text>
+    <rect x="498" y="436" width="284" height="76" rx="9" fill="#0e1628" stroke="#94a3b8" stroke-opacity="0.12"/>
+    <text x="516" y="464" font-size="13" fill="#e2e8f0">Event C · placement</text>
+    <text x="516" y="484" font-size="11" fill="#64748b">Rejected · missing price</text>
+    <rect x="498" y="522" width="284" height="34" rx="7" fill="#3b82f6" fill-opacity="0.08"/>
+    <text x="516" y="544" font-size="11" fill="#93c5fd">Audit log retained for every request</text>
+  </g>
+  <rect x="840" y="210" width="260" height="360" rx="14" fill="#0b1220" stroke="#94a3b8" stroke-opacity="0.14"/>
+  <text x="868" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">CONTROL BOUNDARIES</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1">
+    <text x="868" y="282">• Credentials stay server-side</text>
+    <text x="868" y="310">• Environment separation</text>
+    <text x="868" y="338">• Rate-limit guardrails</text>
+    <text x="868" y="366">• Explicit approval step</text>
+    <text x="868" y="394">• Structured error handling</text>
+    <text x="868" y="422">• No control bypassing</text>
+  </g>
+  <rect x="868" y="452" width="204" height="90" rx="9" fill="#f59e0b" fill-opacity="0.06" stroke="#f59e0b" stroke-opacity="0.25"/>
+  <text x="886" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#fbbf24">OFFICIAL ACCESS ONLY</text>
+  <text x="886" y="500" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">Platform permission and</text>
+  <text x="886" y="516" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#94a3b8">terms are required.</text>
+  <text x="110" y="650" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">Illustrative concept only. Includes Bet365 endpoints only where official access and platform terms allow.</text>
+</svg>

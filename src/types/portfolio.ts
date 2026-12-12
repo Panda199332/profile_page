@@ -31,6 +31,7 @@ export interface Service {
   description: string
   icon: ServiceIcon
   capabilities: string[]
+  href?: string
 }
 
 export interface SkillGroup {

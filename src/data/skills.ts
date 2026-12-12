@@ -28,8 +28,8 @@ export const skillGroups: SkillGroup[] = [
     isPlaceholder: true,
   },
   {
-    title: 'Data & Analytics',
-    description: 'Sports odds research, data preparation, visualization, and monitoring tooling.',
+    title: 'Sports Betting & Data',
+    description: 'Odds comparison, match research, API data, and monitoring tooling.',
     items: [],
     isPlaceholder: true,
   },

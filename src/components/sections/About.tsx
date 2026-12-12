@@ -35,14 +35,15 @@ export function About() {
           <SectionHeading
             eyebrow="About"
             title="A clear, engineering-first approach"
-            description="The work focuses on full-stack web development, AI integration, sports betting data and odds analysis, custom bots, and technical systems."
+            description="The work focuses on AI development, sports betting systems, full-stack web engineering, API integration, and technical problem solving."
           />
 
           <div className="mt-6 max-w-2xl space-y-4 text-pretty text-base leading-7 text-ice-400">
             <p>
               Each area is presented with scope, constraints, and implementation detail rather
-              than unsupported promises. Sports data work is described as statistical research,
-              odds analysis, and monitoring tooling — never as guaranteed outcomes.
+              than unsupported promises. Sports betting systems are described as software, odds
+              analysis, automation, and monitoring — never as guaranteed profit or prediction
+              accuracy.
             </p>
             <p>
               The process is direct: define the problem, keep the interface honest, and make the

@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react'
-import { BrainCircuit, Bot, Check, Code2, LineChart } from 'lucide-react'
+import { ArrowRight, BrainCircuit, Bot, Check, Code2, LineChart } from 'lucide-react'
 import { services } from '@/data/services'
 import type { ServiceIcon } from '@/types/portfolio'
 import { Container } from '@/components/layout/Container'
@@ -58,6 +58,16 @@ export function Services() {
                     </li>
                   ))}
                 </ul>
+
+                {service.href ? (
+                  <a
+                    href={service.href}
+                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-electric-300 transition-colors hover:text-electric-200"
+                  >
+                    Explore {service.title}
+                    <ArrowRight aria-hidden="true" size={15} />
+                  </a>
+                ) : null}
               </li>
             )
           })}

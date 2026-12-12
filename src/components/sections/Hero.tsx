@@ -5,10 +5,10 @@ import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
 
 const focusAreas = [
-  { label: 'Web applications', icon: Code },
-  { label: 'AI automation', icon: BrainCircuit },
-  { label: 'Sports odds analysis', icon: BarChart3 },
-  { label: 'Custom bots', icon: Bot },
+  { label: 'AI development', icon: BrainCircuit },
+  { label: 'Sports betting systems', icon: BarChart3 },
+  { label: 'Full-stack web', icon: Code },
+  { label: 'Custom automation', icon: Bot },
 ]
 
 export function Hero() {
@@ -34,12 +34,13 @@ export function Hero() {
       <Container className="grid items-center gap-14 py-20 sm:py-24 lg:grid-cols-[1.12fr_0.88fr] lg:py-28">
         <div>
           <Badge variant="accent" className="mb-6">
-            Full-stack web, AI &amp; sports data
+            AI development &amp; sports betting systems
           </Badge>
 
           <h1 className="text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ice-100 sm:text-5xl lg:text-6xl">
-            Web products,{' '}
-            <span className="text-electric-400">AI workflows</span>, and sports data tools.
+            AI development and{' '}
+            <span className="text-electric-400">sports betting systems</span>, built as reliable
+            software.
           </h1>
 
           <p className="mt-6 max-w-xl text-pretty text-base leading-7 text-ice-400 sm:text-lg">
@@ -48,11 +49,14 @@ export function Hero() {
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
             <Button href="#projects" size="lg">
-              View project concepts
+              View concepts
               <ArrowRight aria-hidden="true" size={18} />
             </Button>
+            <Button href="#ai" variant="secondary" size="lg">
+              AI development
+            </Button>
             <Button href="#sports" variant="secondary" size="lg">
-              Sports data work
+              Sports betting
             </Button>
           </div>
 
