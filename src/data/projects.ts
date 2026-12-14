@@ -146,4 +146,38 @@ export const projects: Project[] = [
     coverAlt:
       'Abstract illustration of an AI browser agent moving through a page flow with tool connections and an action cache.',
   },
+  {
+    slug: 'betgate365',
+    title: 'BetGate365',
+    categories: ['sports', 'web'],
+    type: 'real',
+    summary:
+      'An independent service that provides a bet365 bet placement API and a live sports data API over HTTP/JSON, removing browser automation from betting workflows.',
+    impact:
+      'Turns browser-based bet365 automation into a stable HTTP API with server-side sessions and idempotent placement, alongside live sports data access.',
+    problem:
+      'Browser bots for bet365 depend on a full browser runtime, ChromeDriver updates, fragile UI selectors, QR login challenges, and constant session maintenance.',
+    solution:
+      'Exposes bet placement and live sports data through one HTTP/JSON contract, with server-side QR authentication, isolated sessions and proxies, idempotency keys, and approval and receipt flows.',
+    features: [
+      'HTTP/JSON bet365 bet placement API',
+      'Live sports data API',
+      'Server-side QR authentication',
+      'Isolated sessions with per-session proxy',
+      'Idempotent placement with retry safety',
+      'Approval, receipt, and open/settled bet flows',
+    ],
+    techStack: [
+      'HTTP / JSON API',
+      'Server-side sessions',
+      'QR authentication',
+      'REST',
+      'Web platform',
+    ],
+    role: 'Service platform, API integration, and website development.',
+    links: [],
+    coverImage: '/images/betgate365.svg',
+    coverAlt:
+      'Abstract illustration of BetGate365 exposing bet placement and live sports data through an HTTP API.',
+  },
 ]
