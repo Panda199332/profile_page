@@ -185,4 +185,49 @@ export const projects: Project[] = [
     coverAlt:
       'Abstract illustration of BetGate365 exposing bet placement and live sports data through an HTTP API.',
   },
+  {
+    slug: 'serverbot-manager',
+    title: 'ServerBot Manager — Multi-Bookmaker Betting Bot Platform',
+    categories: ['sports', 'web'],
+    type: 'real',
+    summary:
+      'An operations platform for creating and running sportsbook bot instances across multiple bookmakers, with per-instance strategies, proxy and Chrome CDP sessions, filters, balances, logs, and settlement management.',
+    impact:
+      'Standardizes multi-bookmaker bot operations into templates and instances with centralized controls, logs, and analytics.',
+    problem:
+      'Each bookmaker has different login, session, odds, and bet flows, so running separate scripts fragments configuration, monitoring, and settlement.',
+    solution:
+      'Separates bot templates from user instances, runs workers with proxy and Chrome CDP sessions, and provides a dashboard for strategy and filter settings, start/stop control, balance checks, live logs, bet history, settlement, and PnL statistics.',
+    features: [
+      'Multi-bookmaker bot template catalog',
+      'Per-user bot instances with strategy configuration',
+      'Copybot, valuebot, and tipsterbot modes',
+      'Edge, odds, sports, and stake filters',
+      'Proxy and Chrome CDP session support',
+      'Start, stop, and emergency stop controls',
+      'Real-time logs and balance checks',
+      'Instance and template performance statistics',
+      'Bet history, settlement, and pending settlement views',
+    ],
+    techStack: [
+      'Next.js',
+      'TypeScript',
+      'NextAuth',
+      'Socket.IO',
+      'REST API',
+      'Worker runtime',
+      'Chrome CDP',
+      'Proxy sessions',
+    ],
+    role: 'Operations dashboard, bot instance management, and stats and settlement UI.',
+    links: [
+      {
+        label: 'Website',
+        url: 'https://bet365.ultrasportsbot.com',
+      },
+    ],
+    coverImage: '/images/serverbot-manager.png',
+    coverAlt:
+      'Screenshot of the ServerBot Manager dashboard showing multi-bookmaker bot templates and performance panels.',
+  },
 ]
