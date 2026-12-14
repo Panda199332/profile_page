@@ -158,11 +158,11 @@ export function AIDevelopment() {
 
         <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-line bg-ink-850/50 p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-xl text-sm leading-6 text-ice-400">
-            A WhatsApp order automation workflow built with n8n is featured in the project
-            gallery, labelled <span className="font-medium text-emerald-200">REAL PROJECT</span>.
+            Selected automation work is featured in the project gallery, labelled{' '}
+            <span className="font-medium text-emerald-200">REAL PROJECT</span>.
           </p>
           <Button href="#projects">
-            View AI projects
+            View projects
             <ArrowRight aria-hidden="true" size={16} />
           </Button>
         </div>

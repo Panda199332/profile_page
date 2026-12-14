@@ -31,7 +31,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="Featured projects"
           title="Selected projects, clearly labelled"
-          description="The gallery mixes operating projects and demo concepts. Sports work covers prediction engines, betting bots, live odds collection, and match research."
+          description="The gallery features a live sports odds collection and surebet scanning system. Each card links to the real repository."
         />
 
         <div className="mt-8 flex flex-col gap-4">
@@ -76,9 +76,8 @@ export function Projects() {
         <div className="mt-8 flex items-start gap-3 rounded-xl border border-line bg-ink-900/60 p-4 text-xs leading-5 text-ice-500">
           <Info aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-electric-400" />
           <p>
-            Real projects are operating systems. Demo concepts illustrate scope and interface
-            thinking and do not represent completed client work, delivered products, verified
-            results, or live services.
+            All projects shown are real, with linked repositories. Claims are limited to what the
+            code and documentation support.
           </p>
         </div>
       </Container>
