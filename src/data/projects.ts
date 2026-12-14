@@ -264,6 +264,38 @@ export const projects: Project[] = [
       'Abstract illustration of WhatsApp messages flowing through an n8n workflow into stored orders.',
   },
   {
+    slug: 'nba-prediction-betting-system',
+    title: 'NBA Prediction Betting System',
+    category: 'ai',
+    type: 'real',
+    summary:
+      'A machine learning system that predicts NBA game winners and totals from team stats and sportsbook odds, with expected value and optional Kelly Criterion stake sizing.',
+    impact:
+      'Turns team stats and book odds into win probabilities, totals, and expected-value signals.',
+    problem:
+      'Comparing matchups across a season by hand makes it difficult to build consistent features or see whether a price offers an edge.',
+    solution:
+      'Collects team stats and odds into SQLite, merges them into matchup features, trains XGBoost and neural network models, and outputs win probabilities, totals, expected value, and optional Kelly sizing through a Flask app.',
+    features: [
+      'Moneyline and totals predictions with XGBoost and neural nets',
+      'Expected value calculation and optional Kelly Criterion sizing',
+      'Automated stats and sportsbook odds ingestion',
+      'Data pipeline and model training scripts',
+      'Flask web app for browsing predictions',
+    ],
+    techStack: ['Python', 'XGBoost', 'TensorFlow', 'Pandas', 'SQLite', 'Flask'],
+    role: 'Model pipeline, data processing, and prediction interface.',
+    links: [
+      {
+        label: 'GitHub',
+        url: 'https://github.com/panoskrik/NBA_prediction_betting_System',
+      },
+    ],
+    coverImage: '/images/nba-prediction.svg',
+    coverAlt:
+      'Abstract illustration of NBA stats and odds flowing through feature building and models into win probabilities and stake sizing.',
+  },
+  {
     slug: 'superagent',
     title: 'SuperAgent',
     category: 'ai',
