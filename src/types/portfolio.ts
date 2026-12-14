@@ -36,6 +36,19 @@ export interface Service {
   href?: string
 }
 
+export type SkillIcon = 'ai' | 'sports' | 'backend' | 'web'
+
+export interface SkillCategory {
+  title: string
+  icon: SkillIcon
+  skills: string[]
+}
+
+export interface TechnologyGroup {
+  label: string
+  items: string[]
+}
+
 export interface SocialLink {
   label: string
   url: string
