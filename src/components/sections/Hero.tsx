@@ -83,9 +83,9 @@ export function Hero() {
                 {profile.name}
               </dd>
             </div>
-            <div className="flex items-start justify-between gap-6 py-3">
-              <dt className="text-sm text-ice-500">Role</dt>
-              <dd className="max-w-[60%] text-right text-sm font-medium text-ice-200">
+            <div className="flex items-start justify-between gap-3 py-3">
+              <dt className="shrink-0 text-sm text-ice-500">Role</dt>
+              <dd className="whitespace-nowrap text-right text-xs font-medium text-ice-200 sm:text-sm">
                 {profile.role}
               </dd>
             </div>
