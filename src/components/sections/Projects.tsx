@@ -21,7 +21,7 @@ export function Projects() {
     () =>
       activeFilter === 'all'
         ? projects
-        : projects.filter((project) => project.category === activeFilter),
+        : projects.filter((project) => project.categories.includes(activeFilter)),
     [activeFilter],
   )
 

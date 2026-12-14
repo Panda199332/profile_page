@@ -10,7 +10,7 @@ export interface ProjectLink {
 export interface Project {
   slug: string
   title: string
-  category: ProjectCategory
+  categories: ProjectCategory[]
   type: ProjectType
   summary: string
   impact: string

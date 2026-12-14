@@ -17,7 +17,7 @@ export const projects: Project[] = [
   {
     slug: 'live-surebet-scanner',
     title: 'Live Surebet Scanner',
-    category: 'sports',
+    categories: ['sports'],
     type: 'real',
     summary:
       'A Python scanner that collects live odds from Goldbet and Pinnacle, matches the same events across both books, and evaluates markets for configurable surebet opportunities.',
@@ -57,7 +57,7 @@ export const projects: Project[] = [
   {
     slug: 'whatsapp-n8n-order-automation',
     title: 'WhatsApp n8n Order Automation',
-    category: 'ai',
+    categories: ['ai'],
     type: 'real',
     summary:
       'A WhatsApp automation system that turns chat messages into orders using n8n workflows, Node.js, and the WhatsApp Business API, with menu browsing, order parsing, confirmation, and status tracking.',
@@ -89,7 +89,7 @@ export const projects: Project[] = [
   {
     slug: 'nba-prediction-betting-system',
     title: 'NBA Prediction Betting System',
-    category: 'ai',
+    categories: ['sports', 'ai'],
     type: 'real',
     summary:
       'A machine learning system that predicts NBA game winners and totals from team stats and sportsbook odds, with expected value and optional Kelly Criterion stake sizing.',
@@ -121,7 +121,7 @@ export const projects: Project[] = [
   {
     slug: 'superagent',
     title: 'SuperAgent',
-    category: 'ai',
+    categories: ['ai'],
     type: 'real',
     summary:
       'An AI browser agent for LLM-driven automation with Playwright/CDP, structured Zod outputs, multi-provider models, MCP tool connections, custom actions, and action-cache replay for deterministic runs.',

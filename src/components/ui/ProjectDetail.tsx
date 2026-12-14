@@ -60,7 +60,11 @@ export function ProjectDetail({ project, onClose }: ProjectDetailProps) {
               <Badge variant={isDemo ? 'demo' : 'real'}>
                 {isDemo ? 'Demo concept' : 'Real project'}
               </Badge>
-              <Badge variant="neutral">{projectCategoryLabels[project.category]}</Badge>
+              {project.categories.map((category) => (
+                <Badge key={category} variant="neutral">
+                  {projectCategoryLabels[category]}
+                </Badge>
+              ))}
             </div>
             <button
               type="button"

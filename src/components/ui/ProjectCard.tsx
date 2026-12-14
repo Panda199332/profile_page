@@ -35,7 +35,7 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
 
       <div className="flex flex-1 flex-col p-6">
         <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ice-500">
-          {projectCategoryLabels[project.category]}
+          {project.categories.map((category) => projectCategoryLabels[category]).join(' · ')}
         </p>
         <h3 className="mt-2 text-lg font-semibold tracking-tight text-ice-100">
           {project.title}
