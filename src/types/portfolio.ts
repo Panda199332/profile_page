@@ -49,9 +49,12 @@ export interface TechnologyGroup {
   items: string[]
 }
 
+export type SocialIcon = 'github' | 'linkedin' | 'website'
+
 export interface SocialLink {
   label: string
   url: string
+  icon?: SocialIcon
 }
 
 export interface Profile {
@@ -62,5 +65,10 @@ export interface Profile {
   email: string | null
   location: string | null
   availability: string | null
+  languages: string[]
+  experience: string | null
+  education: string | null
+  avatarUrl: string | null
+  cvUrl: string | null
   socials: SocialLink[]
 }

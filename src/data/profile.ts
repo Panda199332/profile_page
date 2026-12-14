@@ -13,5 +13,12 @@ export const profile: Profile = {
   email: 'p.krik.nord@gmail.com',
   location: 'Thessaloniki, Greece',
   availability: null,
-  socials: [],
+  languages: [],
+  experience: null,
+  education: null,
+  avatarUrl: null,
+  cvUrl: null,
+  socials: [
+    { label: 'GitHub', url: 'https://github.com/Panda199332', icon: 'github' },
+  ],
 }

@@ -1,6 +1,7 @@
 import { profile } from '@/data/profile'
 import { cn } from '@/lib/cn'
 import { Container } from '@/components/layout/Container'
+import { SocialLinks } from '@/components/ui/SocialLinks'
 
 const footerLinks = [
   { label: 'About', href: '#about' },
@@ -66,20 +67,7 @@ export function Footer() {
               <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-ice-500">
                 Connect
               </h2>
-              <ul className="mt-4 space-y-2.5">
-                {profile.socials.map((social) => (
-                  <li key={social.label}>
-                    <a
-                      href={social.url}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="text-sm text-ice-400 transition-colors hover:text-ice-100"
-                    >
-                      {social.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              <SocialLinks socials={profile.socials} variant="list" className="mt-4" />
             </div>
           ) : null}
         </div>

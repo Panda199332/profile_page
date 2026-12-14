@@ -4,6 +4,7 @@ import { profile } from '@/data/profile'
 import { useActiveSection } from '@/hooks/useActiveSection'
 import { cn } from '@/lib/cn'
 import { Button } from '@/components/ui/Button'
+import { SocialLinks } from '@/components/ui/SocialLinks'
 import { Container } from '@/components/layout/Container'
 
 const navLinks = [
@@ -81,6 +82,9 @@ export function Navbar() {
 
           <div className="flex items-center gap-2">
             <div className="hidden lg:block">
+              <SocialLinks socials={profile.socials} />
+            </div>
+            <div className="hidden lg:block">
               <Button href="#contact">Contact</Button>
             </div>
             <button
@@ -127,6 +131,11 @@ export function Navbar() {
             >
               Contact
             </a>
+            <SocialLinks
+              socials={profile.socials}
+              variant="list"
+              className="mt-3 border-t border-line/70 pt-3"
+            />
           </nav>
         </div>
       </Container>

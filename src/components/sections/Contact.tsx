@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import { Check, Copy, ExternalLink, Mail } from 'lucide-react'
+import { Check, Copy, Mail } from 'lucide-react'
 import { profile } from '@/data/profile'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
+import { SocialLinks } from '@/components/ui/SocialLinks'
 
 const briefItems = [
   'The goal and the problem you want solved',
@@ -65,6 +66,18 @@ export function Contact() {
                     {copied ? 'Email address copied to clipboard' : ''}
                   </span>
                 </div>
+                <p className="mt-3 text-xs text-ice-500">
+                  {profile.cvUrl ? (
+                    <a
+                      href={profile.cvUrl}
+                      className="text-electric-300 underline underline-offset-4 hover:text-electric-200"
+                    >
+                      Download CV
+                    </a>
+                  ) : (
+                    'CV available on request.'
+                  )}
+                </p>
               </div>
             ) : (
               <div className="flex items-start gap-3">
@@ -83,21 +96,7 @@ export function Contact() {
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ice-500">
                   Profiles
                 </p>
-                <ul className="mt-3 space-y-2">
-                  {profile.socials.map((social) => (
-                    <li key={social.label}>
-                      <a
-                        href={social.url}
-                        target="_blank"
-                        rel="noreferrer noopener"
-                        className="inline-flex items-center gap-2 text-sm text-electric-300 underline underline-offset-4 hover:text-electric-200"
-                      >
-                        {social.label}
-                        <ExternalLink aria-hidden="true" size={14} />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                <SocialLinks socials={profile.socials} variant="list" className="mt-3" />
               </div>
             ) : null}
           </div>

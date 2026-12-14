@@ -77,7 +77,10 @@ For each screenshot:
 
 ## Remaining user-provided information
 
-- Verified GitHub, LinkedIn, and Upwork URLs
+- LinkedIn URL (GitHub is already set in `src/data/profile.ts`)
+- CV PDF, then set `cvUrl` to `/cv.pdf` (currently shows "CV available on request")
+- Optional profile photo, then set `avatarUrl` (currently falls back to PK initials)
+- Availability, languages, experience, and education strings, if they should be shown
 - Confirmed skill list
 - Project GitHub / live demo links and any approved metrics
 - Final public domain (update canonical, OG, JSON-LD, robots, and sitemap if it changes)

@@ -1,4 +1,4 @@
-import { ArrowRight, BarChart3, Bot, BrainCircuit, ShieldCheck, Workflow } from 'lucide-react'
+import { ArrowRight, BarChart3, Bot, BrainCircuit, FileText, ShieldCheck, Workflow } from 'lucide-react'
 import { profile } from '@/data/profile'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
@@ -11,7 +11,15 @@ const focusAreas = [
   { label: 'Sports betting automation', icon: BarChart3 },
 ]
 
+function getInitials(name: string): string {
+  const words = name.trim().split(/\s+/).filter(Boolean)
+  if (words.length === 0) return '?'
+  if (words.length === 1) return words[0].slice(0, 2).toUpperCase()
+  return `${words[0][0]}${words[words.length - 1][0]}`.toUpperCase()
+}
+
 export function Hero() {
+  const initials = getInitials(profile.name)
   return (
     <section
       id="home"
@@ -60,6 +68,20 @@ export function Hero() {
             <Button href="#sports" variant="secondary" size="lg">
               Sports betting
             </Button>
+            {profile.cvUrl ? (
+              <Button href={profile.cvUrl} variant="ghost" size="lg">
+                <FileText aria-hidden="true" size={18} />
+                Download CV
+              </Button>
+            ) : (
+              <a
+                href="#contact"
+                className="inline-flex h-12 items-center gap-2 rounded-full px-4 text-sm text-ice-400 transition-colors hover:bg-white/5 hover:text-ice-100 sm:text-base"
+              >
+                <FileText aria-hidden="true" size={18} />
+                CV available on request
+              </a>
+            )}
           </div>
 
           <p className="mt-7 flex items-start gap-2 text-xs leading-5 text-ice-500">
@@ -72,7 +94,24 @@ export function Hero() {
           aria-label="Profile snapshot"
           className="relative rounded-2xl border border-line bg-ink-850/80 p-6 shadow-panel backdrop-blur-sm sm:p-7"
         >
-          <div className="flex items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            {profile.avatarUrl ? (
+              <img
+                src={profile.avatarUrl}
+                alt={`Portrait of ${profile.name}`}
+                width={48}
+                height={48}
+                loading="lazy"
+                className="h-12 w-12 rounded-full object-cover ring-1 ring-line-strong"
+              />
+            ) : (
+              <span
+                aria-hidden="true"
+                className="grid h-12 w-12 place-items-center rounded-full border border-electric-500/30 bg-electric-500/10 font-mono text-sm font-semibold text-electric-200"
+              >
+                {initials}
+              </span>
+            )}
             <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-ice-400">
               Profile snapshot
             </h2>
@@ -91,18 +130,42 @@ export function Hero() {
                 {profile.role}
               </dd>
             </div>
-            {profile.email ? (
-              <div className="flex items-start justify-between gap-6 py-3">
-                <dt className="text-sm text-ice-500">Email</dt>
-                <dd className="max-w-[60%] text-right text-sm text-ice-300">{profile.email}</dd>
-              </div>
-            ) : null}
             {profile.availability ? (
               <div className="flex items-start justify-between gap-6 py-3">
                 <dt className="text-sm text-ice-500">Availability</dt>
                 <dd className="max-w-[60%] text-right text-sm text-ice-300">
                   {profile.availability}
                 </dd>
+              </div>
+            ) : null}
+            {profile.experience ? (
+              <div className="flex items-start justify-between gap-6 py-3">
+                <dt className="text-sm text-ice-500">Experience</dt>
+                <dd className="max-w-[60%] text-right text-sm text-ice-300">
+                  {profile.experience}
+                </dd>
+              </div>
+            ) : null}
+            {profile.languages.length > 0 ? (
+              <div className="flex items-start justify-between gap-6 py-3">
+                <dt className="text-sm text-ice-500">Languages</dt>
+                <dd className="max-w-[60%] text-right text-sm text-ice-300">
+                  {profile.languages.join(', ')}
+                </dd>
+              </div>
+            ) : null}
+            {profile.education ? (
+              <div className="flex items-start justify-between gap-6 py-3">
+                <dt className="text-sm text-ice-500">Education</dt>
+                <dd className="max-w-[60%] text-right text-sm text-ice-300">
+                  {profile.education}
+                </dd>
+              </div>
+            ) : null}
+            {profile.email ? (
+              <div className="flex items-start justify-between gap-6 py-3">
+                <dt className="text-sm text-ice-500">Email</dt>
+                <dd className="max-w-[60%] text-right text-sm text-ice-300">{profile.email}</dd>
               </div>
             ) : null}
             {profile.location ? (

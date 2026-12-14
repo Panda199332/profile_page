@@ -81,6 +81,24 @@ export function About() {
               <dt className="text-ice-500">Name</dt>
               <dd className="text-right font-medium text-ice-200">{profile.name}</dd>
             </div>
+            {profile.experience ? (
+              <div className="flex items-center justify-between gap-6 py-3">
+                <dt className="text-ice-500">Experience</dt>
+                <dd className="text-right text-ice-300">{profile.experience}</dd>
+              </div>
+            ) : null}
+            {profile.languages.length > 0 ? (
+              <div className="flex items-center justify-between gap-6 py-3">
+                <dt className="text-ice-500">Languages</dt>
+                <dd className="text-right text-ice-300">{profile.languages.join(', ')}</dd>
+              </div>
+            ) : null}
+            {profile.education ? (
+              <div className="flex items-center justify-between gap-6 py-3">
+                <dt className="text-ice-500">Education</dt>
+                <dd className="text-right text-ice-300">{profile.education}</dd>
+              </div>
+            ) : null}
             {profile.email ? (
               <div className="flex items-center justify-between gap-6 py-3">
                 <dt className="text-ice-500">Email</dt>

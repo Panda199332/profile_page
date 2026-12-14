@@ -61,7 +61,7 @@ Editable content lives in `src/data/`. Do not hardcode profile or project copy i
 
 Replace the placeholders in `src/data/`:
 
-1. `profile.ts` — confirmed display name, email, location, availability, and verified social URLs.
+1. `profile.ts` — confirmed display name, email, location, availability, languages, experience, education, avatar, CV, and verified social URLs.
 2. `skills.ts` — technologies you can genuinely use. No percentages or invented years.
 3. `projects.ts` — replace demo concepts with approved real project entries, verified links, and screenshots.
 4. `index.html` — title, description, Open Graph copy, JSON-LD, and canonical URL (currently `https://ryong-site.vercel.app/`).
