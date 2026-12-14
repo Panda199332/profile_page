@@ -43,9 +43,11 @@ export function Hero() {
             systems.
           </h1>
 
-          <p className="mt-6 max-w-xl text-pretty text-base leading-7 text-ice-400 sm:text-lg">
-            {profile.summary}
-          </p>
+          <div className="mt-6 max-w-xl space-y-3 text-pretty text-base leading-7 text-ice-400 sm:text-lg">
+            {profile.summary.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
             <Button href="#projects" size="lg">

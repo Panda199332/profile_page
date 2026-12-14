@@ -43,7 +43,7 @@ export interface Profile {
   name: string
   role: string
   positioning: string
-  summary: string
+  summary: string[]
   email: string | null
   location: string | null
   availability: string | null
