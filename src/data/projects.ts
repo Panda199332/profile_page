@@ -258,6 +258,38 @@ export const projects: Project[] = [
       'Abstract illustration of connected nodes representing an AI-assisted workflow.',
   },
   {
+    slug: 'whatsapp-n8n-order-automation',
+    title: 'WhatsApp n8n Order Automation',
+    category: 'ai',
+    type: 'real',
+    summary:
+      'A WhatsApp automation system that turns chat messages into orders using n8n workflows, Node.js, and the WhatsApp Business API, with menu browsing, order parsing, confirmation, and status tracking.',
+    impact:
+      'Automates the full order lifecycle from a WhatsApp conversation to a stored order record.',
+    problem:
+      'Handling orders over WhatsApp manually means parsing free-form messages, replying to menu and status questions, and keeping customer records consistent across every conversation.',
+    solution:
+      'Routes incoming WhatsApp webhook messages through n8n workflows that classify commands, parse item quantities, create customer and order records in SQLite, and send confirmation or tracking replies.',
+    features: [
+      'WhatsApp Business API webhook integration',
+      'n8n workflow routing for menu, order, and status commands',
+      'Order parsing from item ID and quantity messages',
+      'Customer and order storage in SQLite',
+      'Order status tracking and confirmation replies',
+    ],
+    techStack: ['Node.js', 'n8n', 'WhatsApp Business API', 'SQLite', 'REST API'],
+    role: 'Workflow automation design, Node.js services, and WhatsApp API integration.',
+    links: [
+      {
+        label: 'GitHub',
+        url: 'https://github.com/panoskrik/whatsapp_n8n_atuomation',
+      },
+    ],
+    coverImage: '/images/whatsapp-automation.svg',
+    coverAlt:
+      'Abstract illustration of WhatsApp messages flowing through an n8n workflow into stored orders.',
+  },
+  {
     slug: 'superagent',
     title: 'SuperAgent',
     category: 'ai',
