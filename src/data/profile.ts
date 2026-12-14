@@ -2,7 +2,7 @@ import type { Profile } from '@/types/portfolio'
 
 export const profile: Profile = {
   name: 'Panagiotis Chrysovalantis K',
-  role: 'AI & Sports Betting Systems · Full-Stack Web',
+  role: 'AI Engineer & Sports Betting Automation Specialist',
   positioning:
     'AI development · sports betting systems · full-stack web · API integrations · odds analysis',
   summary:
