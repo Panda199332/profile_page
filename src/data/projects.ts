@@ -232,32 +232,6 @@ export const projects: Project[] = [
       'Abstract illustration of a match model calibration chart with baseline and predicted values.',
   },
   {
-    slug: 'ai-support-workflow',
-    title: 'AI Support Workflow Assistant',
-    category: 'ai',
-    type: 'real',
-    summary:
-      'An operating AI-assisted support workspace that answers from internal documentation with source citations and a review-first workflow.',
-    impact:
-      'Answers from internal docs with citations and a human review step.',
-    problem:
-      'Support teams need faster access to internal documentation without losing traceability or sending unverified answers.',
-    solution:
-      'The workspace combines a conversation panel, retrieved source references, and a human review step before any response is sent.',
-    features: [
-      'Conversation and source-citation interface',
-      'Prompt template library',
-      'Confidence and review indicators',
-      'Evaluation checklist and review workflow',
-    ],
-    techStack: ['React', 'TypeScript', 'AI API integration', 'Retrieval workflow'],
-    role: 'Design, workflow mapping, and interface implementation.',
-    links: [],
-    coverImage: '/images/ai-workflow.svg',
-    coverAlt:
-      'Abstract illustration of connected nodes representing an AI-assisted workflow.',
-  },
-  {
     slug: 'whatsapp-n8n-order-automation',
     title: 'WhatsApp n8n Order Automation',
     category: 'ai',
