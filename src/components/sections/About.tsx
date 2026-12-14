@@ -34,7 +34,7 @@ export function About() {
           <SectionHeading
             eyebrow="About"
             title="A clear, engineering-first approach"
-            description="The work focuses on AI development, sports betting systems, full-stack web engineering, API integration, and technical problem solving."
+            description="The work focuses on AI engineering, sports betting automation, prediction models, odds data pipelines, API integration, and technical problem solving."
           />
 
           <div className="mt-6 max-w-2xl space-y-4 text-pretty text-base leading-7 text-ice-400">

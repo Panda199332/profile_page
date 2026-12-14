@@ -1,14 +1,14 @@
-import { ArrowRight, BarChart3, Bot, BrainCircuit, Code, ShieldCheck } from 'lucide-react'
+import { ArrowRight, BarChart3, BrainCircuit, Code, ShieldCheck, Target } from 'lucide-react'
 import { profile } from '@/data/profile'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
 
 const focusAreas = [
-  { label: 'AI development', icon: BrainCircuit },
-  { label: 'Sports betting systems', icon: BarChart3 },
-  { label: 'Full-stack web', icon: Code },
-  { label: 'Custom automation', icon: Bot },
+  { label: 'AI engineering', icon: BrainCircuit },
+  { label: 'Sports betting automation', icon: BarChart3 },
+  { label: 'Prediction models', icon: Target },
+  { label: 'API integrations', icon: Code },
 ]
 
 export function Hero() {
@@ -34,13 +34,13 @@ export function Hero() {
       <Container className="grid items-center gap-14 py-20 sm:py-24 lg:grid-cols-[1.12fr_0.88fr] lg:py-28">
         <div>
           <Badge variant="accent" className="mb-6">
-            AI development &amp; sports betting systems
+            AI engineering &amp; sports betting automation
           </Badge>
 
           <h1 className="text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-ice-100 sm:text-5xl lg:text-6xl">
-            AI development and{' '}
-            <span className="text-electric-400">sports betting systems</span>, built as reliable
-            software.
+            AI engineering and{' '}
+            <span className="text-electric-400">sports betting automation</span>, built as reliable
+            systems.
           </h1>
 
           <p className="mt-6 max-w-xl text-pretty text-base leading-7 text-ice-400 sm:text-lg">
@@ -53,7 +53,7 @@ export function Hero() {
               <ArrowRight aria-hidden="true" size={18} />
             </Button>
             <Button href="#ai" variant="secondary" size="lg">
-              AI development
+              AI engineering
             </Button>
             <Button href="#sports" variant="secondary" size="lg">
               Sports betting
