@@ -7,7 +7,7 @@ export const profile: Profile = {
     'AI development · sports betting systems · full-stack web · API integrations · odds analysis',
   summary:
     'I build AI applications and sports betting systems — prediction and valuebet engines, automated bookmaker bots, live odds data pipelines, and API integrations — alongside full-stack web products. Clear interfaces, explicit boundaries, and maintainable code.',
-  email: null,
+  email: 'p.krik.nord@gmail.com',
   location: 'Thessaloniki, Greece',
   availability: null,
   socials: [],
