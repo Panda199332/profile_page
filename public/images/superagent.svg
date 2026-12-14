@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="SuperAgent AI browser agent illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b16"/>
+      <stop offset="1" stop-color="#0a1526"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#94a3b8" stroke-opacity="0.07"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#3b82f6" fill-opacity="0.7"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect x="70" y="70" width="1060" height="610" rx="24" fill="#080e1a" fill-opacity="0.8" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <rect x="960" y="100" width="140" height="34" rx="17" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="982" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#34d399">REAL PROJECT</text>
+  <text x="110" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">AI BROWSER AGENT</text>
+  <text x="110" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#f1f5f9">SuperAgent</text>
+  <text x="110" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">Natural-language tasks, structured outputs, deterministic replay</text>
+
+  <rect x="110" y="270" width="210" height="130" rx="14" fill="#0b1220" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <text x="136" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">TASK INPUT</text>
+  <text x="136" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e2e8f0">Natural-language</text>
+  <text x="136" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e2e8f0">page task</text>
+  <rect x="136" y="366" width="120" height="22" rx="5" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.3"/>
+  <text x="152" y="381" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#93c5fd">MULTI-PAGE SESSION</text>
+
+  <rect x="370" y="270" width="230" height="130" rx="14" fill="#0b1220" stroke="#3b82f6" stroke-opacity="0.4"/>
+  <text x="396" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">AI PAGE ACTIONS</text>
+  <text x="396" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#93c5fd">page.ai()</text>
+  <text x="396" y="356" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">Playwright / CDP control</text>
+  <text x="396" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">Zod-validated outputs</text>
+
+  <rect x="650" y="270" width="230" height="130" rx="14" fill="#0b1220" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <text x="676" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">TOOLS &amp; MODELS</text>
+  <text x="676" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1">Multi-provider models</text>
+  <text x="676" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1">MCP tool connections</text>
+  <text x="676" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1">Custom actions</text>
+
+  <rect x="930" y="270" width="180" height="130" rx="14" fill="#0b1220" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <text x="956" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">ACTION CACHE</text>
+  <text x="956" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#67e8f9">XPath replay</text>
+  <text x="956" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">LLM fallback when</text>
+  <text x="956" y="370" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#94a3b8">the page changes</text>
+
+  <g stroke="#3b82f6" stroke-opacity="0.5" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M320 335H362"/>
+    <path d="M600 335H642"/>
+    <path d="M880 335H922"/>
+  </g>
+
+  <rect x="370" y="440" width="740" height="120" rx="16" fill="#0b1220" stroke="#94a3b8" stroke-opacity="0.14"/>
+  <text x="398" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">DETERMINISTIC RUNS</text>
+  <text x="398" y="504" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#e2e8f0">Cache the action, replay it with XPath, fall back to the model when the page changes.</text>
+  <rect x="398" y="520" width="300" height="3" rx="1.5" fill="url(#line)"/>
+
+  <text x="110" y="650" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Operating browser automation. No model output or client data is shown.</text>
+</svg>

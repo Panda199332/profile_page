@@ -10,6 +10,7 @@ export const projectCategoryLabels: Record<ProjectCategory, string> = {
 export const projectCategoryOptions: Array<{ value: ProjectCategory | 'all'; label: string }> = [
   { value: 'all', label: 'All work' },
   { value: 'sports', label: 'Sports Betting' },
+  { value: 'ai', label: 'AI & Automation' },
 ]
 
 export const projects: Project[] = [
@@ -52,5 +53,97 @@ export const projects: Project[] = [
     coverImage: '/images/live-surebet-scanner.svg',
     coverAlt:
       'Abstract illustration comparing Goldbet and Pinnacle live odds feeding a surebet evaluation engine.',
+  },
+  {
+    slug: 'whatsapp-n8n-order-automation',
+    title: 'WhatsApp n8n Order Automation',
+    category: 'ai',
+    type: 'real',
+    summary:
+      'A WhatsApp automation system that turns chat messages into orders using n8n workflows, Node.js, and the WhatsApp Business API, with menu browsing, order parsing, confirmation, and status tracking.',
+    impact:
+      'Automates the full order lifecycle from a WhatsApp conversation to a stored order record.',
+    problem:
+      'Handling orders over WhatsApp manually means parsing free-form messages, replying to menu and status questions, and keeping customer records consistent across every conversation.',
+    solution:
+      'Routes incoming WhatsApp webhook messages through n8n workflows that classify commands, parse item quantities, create customer and order records in SQLite, and send confirmation or tracking replies.',
+    features: [
+      'WhatsApp Business API webhook integration',
+      'n8n workflow routing for menu, order, and status commands',
+      'Order parsing from item ID and quantity messages',
+      'Customer and order storage in SQLite',
+      'Order status tracking and confirmation replies',
+    ],
+    techStack: ['Node.js', 'n8n', 'WhatsApp Business API', 'SQLite', 'REST API'],
+    role: 'Workflow automation design, Node.js services, and WhatsApp API integration.',
+    links: [
+      {
+        label: 'GitHub',
+        url: 'https://github.com/panoskrik/whatsapp_n8n_atuomation',
+      },
+    ],
+    coverImage: '/images/whatsapp-automation.svg',
+    coverAlt:
+      'Abstract illustration of WhatsApp messages flowing through an n8n workflow into stored orders.',
+  },
+  {
+    slug: 'nba-prediction-betting-system',
+    title: 'NBA Prediction Betting System',
+    category: 'ai',
+    type: 'real',
+    summary:
+      'A machine learning system that predicts NBA game winners and totals from team stats and sportsbook odds, with expected value and optional Kelly Criterion stake sizing.',
+    impact:
+      'Turns team stats and book odds into win probabilities, totals, and expected-value signals.',
+    problem:
+      'Comparing matchups across a season by hand makes it difficult to build consistent features or see whether a price offers an edge.',
+    solution:
+      'Collects team stats and odds into SQLite, merges them into matchup features, trains XGBoost and neural network models, and outputs win probabilities, totals, expected value, and optional Kelly sizing through a Flask app.',
+    features: [
+      'Moneyline and totals predictions with XGBoost and neural nets',
+      'Expected value calculation and optional Kelly Criterion sizing',
+      'Automated stats and sportsbook odds ingestion',
+      'Data pipeline and model training scripts',
+      'Flask web app for browsing predictions',
+    ],
+    techStack: ['Python', 'XGBoost', 'TensorFlow', 'Pandas', 'SQLite', 'Flask'],
+    role: 'Model pipeline, data processing, and prediction interface.',
+    links: [
+      {
+        label: 'GitHub',
+        url: 'https://github.com/panoskrik/NBA_prediction_betting_System',
+      },
+    ],
+    coverImage: '/images/nba-prediction.svg',
+    coverAlt:
+      'Abstract illustration of NBA stats and odds flowing through feature building and models into win probabilities and stake sizing.',
+  },
+  {
+    slug: 'superagent',
+    title: 'SuperAgent',
+    category: 'ai',
+    type: 'real',
+    summary:
+      'An AI browser agent for LLM-driven automation with Playwright/CDP, structured Zod outputs, multi-provider models, MCP tool connections, custom actions, and action-cache replay for deterministic runs.',
+    impact:
+      'Makes browser agent runs repeatable via cached action replay and model fallback.',
+    problem:
+      'LLM-driven browser tasks can drift between runs and across model providers, which makes automation hard to reproduce.',
+    solution:
+      'Combines Playwright/CDP automation with structured Zod outputs, multi-provider models, MCP tool connections, custom actions, and an action cache with XPath replay and LLM fallback.',
+    features: [
+      'Natural-language page tasks via page.ai()',
+      'Multi-page agent sessions',
+      'MCP client for external tools',
+      'Action cache + XPath replay with LLM fallback',
+    ],
+    techStack: ['TypeScript', 'Playwright', 'CDP', 'Zod', 'MCP'],
+    role: 'AI agent design, workflow, and tooling architecture.',
+    links: [
+      { label: 'GitHub', url: 'https://github.com/panoskrik/SuperAgent' },
+    ],
+    coverImage: '/images/superagent.svg',
+    coverAlt:
+      'Abstract illustration of an AI browser agent moving through a page flow with tool connections and an action cache.',
   },
 ]

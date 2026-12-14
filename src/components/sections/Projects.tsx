@@ -31,7 +31,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="Featured projects"
           title="Selected projects, clearly labelled"
-          description="The gallery features a live sports odds collection and surebet scanning system. Each card links to the real repository."
+          description="The gallery features a live sports odds system and AI automation projects. Each card links to the real repository."
         />
 
         <div className="mt-8 flex flex-col gap-4">
