@@ -225,6 +225,10 @@ export const projects: Project[] = [
         label: 'Website',
         url: 'https://bet365.ultrasportsbot.com',
       },
+      {
+        label: 'GitHub',
+        url: 'https://github.com/panoskrik',
+      },
     ],
     coverImage: '/images/serverbot-manager.png',
     coverAlt:
