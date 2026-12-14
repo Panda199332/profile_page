@@ -4,9 +4,9 @@ export const profile: Profile = {
   name: 'Panagiotis Chrysovalantis K',
   role: 'AI Engineer & Sports Betting Automation Specialist',
   positioning:
-    'AI engineering · sports betting automation · prediction models · odds data pipelines · API integrations',
+    'AI engineering · LLM applications · retrieval & evaluation · sports betting automation · live odds data',
   summary:
-    'I engineer AI systems and sports betting automation — prediction and valuebet engines, automated bookmaker bots, live odds data pipelines, and API integrations. Clear interfaces, explicit boundaries, and maintainable code.',
+    'I engineer AI systems — assistants, document Q&A with retrieval, model and tool API integration, evaluation, and guardrails — and sports betting automation: prediction and valuebet engines, automated bookmaker bots, and live odds data pipelines. Clear interfaces, explicit boundaries, and maintainable code.',
   email: 'p.krik.nord@gmail.com',
   location: 'Thessaloniki, Greece',
   availability: null,
