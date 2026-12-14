@@ -162,7 +162,7 @@ export function AIDevelopment() {
             <span className="font-medium text-emerald-200">REAL PROJECT</span>.
           </p>
           <Button href="#projects">
-            View AI concepts
+            View AI projects
             <ArrowRight aria-hidden="true" size={16} />
           </Button>
         </div>

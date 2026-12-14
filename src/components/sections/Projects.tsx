@@ -27,8 +27,8 @@ export function Projects() {
       <Container>
         <SectionHeading
           eyebrow="Featured projects"
-          title="Project concepts, clearly labelled"
-          description="Every entry in this gallery is an illustrative demo concept. Sports betting concepts cover prediction engines, betting bots, live odds collection, and match research."
+          title="Selected projects, clearly labelled"
+          description="The gallery mixes operating projects and demo concepts. Sports work covers prediction engines, betting bots, live odds collection, and match research."
         />
 
         <div className="mt-8 flex flex-col gap-4">
@@ -59,7 +59,7 @@ export function Projects() {
           </div>
 
           <p aria-live="polite" className="text-xs text-ice-500">
-            Showing {filteredProjects.length} demo concept
+            Showing {filteredProjects.length} project
             {filteredProjects.length === 1 ? '' : 's'}.
           </p>
         </div>
@@ -73,8 +73,9 @@ export function Projects() {
         <div className="mt-8 flex items-start gap-3 rounded-xl border border-line bg-ink-900/60 p-4 text-xs leading-5 text-ice-500">
           <Info aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-electric-400" />
           <p>
-            Demo concepts illustrate scope and interface thinking. They do not represent completed
-            client work, delivered products, verified results, or live services.
+            Real projects are operating systems. Demo concepts illustrate scope and interface
+            thinking and do not represent completed client work, delivered products, verified
+            results, or live services.
           </p>
         </div>
       </Container>

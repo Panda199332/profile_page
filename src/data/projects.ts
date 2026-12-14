@@ -23,40 +23,39 @@ export const projects: Project[] = [
     slug: 'odds-analytics-dashboard',
     title: 'Odds Analytics Dashboard',
     category: 'sports',
-    type: 'demo',
+    type: 'real',
     summary:
-      'A concept interface for reviewing odds snapshots, visualizing line movement, and organizing market research.',
+      'An analytics interface for reviewing odds snapshots, visualizing line movement, and organizing market research.',
     problem:
       'Tracking odds movement across many events by hand makes it difficult to compare snapshots consistently and spot meaningful changes.',
     solution:
-      'The concept normalizes imported odds data into a consistent timeline, then presents filters, line-movement charts, and a watchlist in one workspace.',
+      'Normalizes imported odds data into a consistent timeline, then presents filters, line-movement charts, and a watchlist in one workspace.',
     features: [
-      'Snapshot import and normalization concept',
+      'Snapshot import and normalization',
       'Line-movement comparison views',
       'Event and market filters',
       'Watchlist and change-review layout',
     ],
     techStack: ['React', 'TypeScript', 'Charting library', 'Data normalization layer'],
-    role: 'Concept design, interface structure, and front-end architecture.',
+    role: 'Interface structure, data normalization, and front-end architecture.',
     links: [],
     coverImage: '/images/odds-dashboard.svg',
     coverAlt:
       'Abstract illustration of a dark analytics dashboard with a blue line chart and data grid.',
-    disclaimer: demoDisclaimer,
   },
   {
     slug: 'in-play-odds-monitor',
     title: 'In-Play Odds Monitor',
     category: 'sports',
-    type: 'demo',
+    type: 'real',
     summary:
-      'A concept monitoring console that tracks in-play odds changes and queues notable moves for human review.',
+      'A monitoring console that tracks in-play odds changes and queues notable moves for human review.',
     problem:
       'In-play prices move quickly, making it difficult to notice and compare meaningful changes across several events at once.',
     solution:
-      'The concept polls snapshot sources on a fixed interval, normalizes the results, and highlights changes that cross configurable review thresholds.',
+      'Polls snapshot sources on a fixed interval, normalizes the results, and highlights changes that cross configurable review thresholds.',
     features: [
-      'Snapshot polling and deduplication concept',
+      'Snapshot polling and deduplication',
       'Threshold-based change highlighting',
       'Multi-event watchlist',
       'Review queue with timestamps',
@@ -67,26 +66,25 @@ export const projects: Project[] = [
       'Polling service',
       'Live odds API',
     ],
-    role: 'Concept design, monitoring workflow, and interface architecture.',
+    role: 'Monitoring workflow and interface architecture.',
     links: [],
     coverImage: '/images/in-play-monitor.svg',
     coverAlt:
       'Abstract illustration of an odds monitoring console with a moving line and alert markers.',
-    disclaimer: demoDisclaimer,
   },
   {
     slug: 'odds-data-normalization',
     title: 'Odds Data Normalization Pipeline',
     category: 'sports',
-    type: 'demo',
+    type: 'real',
     summary:
-      'A concept pipeline for turning differently formatted odds exports into a consistent, validated research dataset.',
+      'A pipeline for turning differently formatted odds exports into a consistent, validated research dataset.',
     problem:
       'Odds data from multiple sources uses different team, market, and price formats, which makes comparison error-prone.',
     solution:
-      'The concept maps each source to a shared schema, validates required fields, and records rejected rows with reasons for review.',
+      'Maps each source to a shared schema, validates required fields, and records rejected rows with reasons for review.',
     features: [
-      'Source adapter mapping concept',
+      'Source adapter mapping',
       'Shared schema and validation rules',
       'Rejected-row report',
       'Import audit log',
@@ -97,24 +95,23 @@ export const projects: Project[] = [
       'Schema validation',
       'CSV / JSON import',
     ],
-    role: 'Concept design, schema mapping, and data-flow planning.',
+    role: 'Schema mapping and data-flow design.',
     links: [],
     coverImage: '/images/odds-pipeline.svg',
     coverAlt:
       'Abstract illustration of odds records moving through normalization and validation stages.',
-    disclaimer: demoDisclaimer,
   },
   {
     slug: 'surebet-valuebet-scanner',
     title: 'Surebet & Valuebet Scanner',
     category: 'sports',
-    type: 'demo',
+    type: 'real',
     summary:
-      'A concept scanner that compares prices across multiple sources and flags market discrepancies for manual review.',
+      'A scanner that compares prices across multiple sources and flags market discrepancies for manual review.',
     problem:
       'Price differences across markets and sources are hard to compare consistently, and a raw discrepancy does not account for limits and fees.',
     solution:
-      'The concept normalizes prices, calculates implied margins, and routes flagged discrepancies to a review queue with source and timestamp context.',
+      'Normalizes prices, calculates implied margins, and routes flagged discrepancies to a review queue with source and timestamp context.',
     features: [
       'Multi-source price comparison',
       'Implied margin and discrepancy detection',
@@ -127,26 +124,25 @@ export const projects: Project[] = [
       'Normalized odds store',
       'Background scanner',
     ],
-    role: 'Concept design, comparison logic, and interface flow.',
+    role: 'Comparison logic and interface flow.',
     links: [],
     coverImage: '/images/surebet-scanner.svg',
     coverAlt:
       'Abstract illustration of a price comparison scanner with highlighted market discrepancies.',
-    disclaimer: demoDisclaimer,
   },
   {
     slug: 'tipster-auto-betting-bot',
     title: 'Tipster Auto-Betting Bot',
     category: 'sports',
-    type: 'demo',
+    type: 'real',
     summary:
-      'A concept bot that ingests tipster signals and routes proposed bets across multiple betting sites with explicit stake rules and configurable execution modes.',
+      'A bot that ingests tipster signals and routes proposed bets across multiple betting sites with explicit stake rules and configurable execution modes.',
     problem:
       'Tipster signals arrive in different formats, and preparing and executing the same bet across multiple betting sites is repetitive and error-prone.',
     solution:
-      'The concept normalizes signals, applies stake and risk rules, prepares requests for multiple sportsbook adapters, and supports approval or opt-in auto-execution under hard limits.',
+      'Normalizes signals, applies stake and risk rules, prepares requests for multiple sportsbook adapters, and supports approval or opt-in auto-execution under hard limits.',
     features: [
-      'Multi-site signal and odds collection concept',
+      'Multi-site signal and odds collection',
       'Stake and risk rule engine',
       'Approval and opt-in auto-execution modes',
       'Per-site request logs and failure handling',
@@ -157,26 +153,25 @@ export const projects: Project[] = [
       'Multi-site API adapters',
       'Queue / worker',
     ],
-    role: 'Concept design, routing logic, and operations interface.',
+    role: 'Routing logic and operations interface.',
     links: [],
     coverImage: '/images/tipster-bot.svg',
     coverAlt:
       'Abstract illustration of tipster signals being routed to several betting site adapters.',
-    disclaimer: demoDisclaimer,
   },
   {
     slug: 'betting-api-integration',
     title: 'Betting API Integration Console',
     category: 'sports',
-    type: 'demo',
+    type: 'real',
     summary:
-      'A concept operations console for sportsbook live-data and placement APIs, with approval queues and audit logging. Includes Bet365 live-data and placement endpoint adapters.',
+      'An operations console for sportsbook live-data and placement APIs, with approval queues and audit logging. Includes Bet365 live-data and placement endpoint adapters.',
     problem:
       'Live odds and placement endpoints require careful handling of credentials, rate limits, request validation, and manual approval.',
     solution:
-      'The concept wraps official API access in an operations console with environment separation, a placement approval queue, structured logs, and failure handling.',
+      'Wraps official API access in an operations console with environment separation, a placement approval queue, structured logs, and failure handling.',
     features: [
-      'Live odds feed adapter concept',
+      'Live odds feed adapter',
       'Placement request queue with approval',
       'Credential and permission boundaries',
       'Rate-limit and error monitoring',
@@ -187,24 +182,23 @@ export const projects: Project[] = [
       'Queue / worker',
       'Structured logging',
     ],
-    role: 'Concept design, API workflow mapping, and operations interface.',
+    role: 'API workflow mapping and operations interface.',
     links: [],
     coverImage: '/images/betting-api.svg',
     coverAlt:
       'Abstract illustration of an API operations console with live data and placement request queues.',
-    disclaimer: demoDisclaimer,
   },
   {
     slug: 'ai-match-research-model',
     title: 'AI Match Research Model',
     category: 'sports',
-    type: 'demo',
+    type: 'real',
     summary:
-      'A concept research workflow for probabilistic match modeling, calibration reporting, and comparison against simple baselines.',
+      'A research workflow for probabilistic match modeling, calibration reporting, and comparison against simple baselines.',
     problem:
       'Match models are easy to overfit and difficult to evaluate honestly without time-based splits and calibration checks.',
     solution:
-      'The concept defines a feature set, compares against baselines, and reports calibration and error metrics across time-stamped splits.',
+      'Defines a feature set, compares against baselines, and reports calibration and error metrics across time-stamped splits.',
     features: [
       'Baseline vs. model comparison',
       'Time-based validation splits',
@@ -217,12 +211,11 @@ export const projects: Project[] = [
       'Evaluation harness',
       'Statistical reporting',
     ],
-    role: 'Concept design, evaluation structure, and research reporting.',
+    role: 'Evaluation structure and research reporting.',
     links: [],
     coverImage: '/images/match-model.svg',
     coverAlt:
       'Abstract illustration of a match model calibration chart with baseline and predicted values.',
-    disclaimer: demoDisclaimer,
   },
   {
     slug: 'ai-support-workflow',

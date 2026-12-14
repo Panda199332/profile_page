@@ -165,11 +165,11 @@ export function SportsData() {
 
         <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-line bg-ink-850/50 p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-xl text-sm leading-6 text-ice-400">
-            The project gallery includes prediction, automation, and live-data concepts, each
-            clearly labelled <span className="font-medium text-amber-200">DEMO CONCEPT</span>.
+            The project gallery includes operating prediction, automation, and live-data systems,
+            all labelled <span className="font-medium text-emerald-200">REAL PROJECT</span>.
           </p>
           <Button href="#projects">
-            View betting systems concepts
+            View betting systems
             <ArrowRight aria-hidden="true" size={16} />
           </Button>
         </div>

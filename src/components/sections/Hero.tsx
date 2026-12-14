@@ -51,7 +51,7 @@ export function Hero() {
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
             <Button href="#projects" size="lg">
-              View concepts
+              View projects
               <ArrowRight aria-hidden="true" size={18} />
             </Button>
             <Button href="#ai" variant="secondary" size="lg">
