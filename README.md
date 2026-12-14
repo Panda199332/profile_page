@@ -20,6 +20,10 @@ npm run lint      # oxlint
 npm run typecheck # TypeScript project check
 ```
 
+## Rendering
+
+`npm run build` runs three steps: the client build, an SSR build of `src/entry-server.tsx`, and `scripts/prerender.mjs`, which injects the rendered markup into `dist/index.html`. The client hydrates that markup, so crawlers receive the full page content without executing JavaScript.
+
 ## Structure
 
 ```text
@@ -33,8 +37,11 @@ src/
 ├─ lib/          # small utilities
 ├─ types/        # portfolio data types
 ├─ App.tsx
+├─ entry-server.tsx  # SSR entry used for prerendering
 ├─ main.tsx
 └─ index.css
+scripts/
+└─ prerender.mjs  # injects SSR markup into dist/index.html
 ```
 
 Editable content lives in `src/data/`. Do not hardcode profile or project copy inside components.
@@ -57,8 +64,9 @@ Replace the placeholders in `src/data/`:
 1. `profile.ts` — confirmed display name, email, location, availability, and verified social URLs.
 2. `skills.ts` — technologies you can genuinely use. No percentages or invented years.
 3. `projects.ts` — replace demo concepts with approved real project entries, verified links, and screenshots.
-4. `index.html` — title, description, Open Graph copy, site name, and canonical URL when the domain is known.
-5. `public/og-image.svg` — replace with a 1200×630 PNG/JPG for reliable social previews.
+4. `index.html` — title, description, Open Graph copy, JSON-LD, and canonical URL (currently `https://ryong-site.vercel.app/`).
+5. `public/og-image.png` — 1200×630 social preview (regenerate from `og-image.svg` if the copy changes).
+6. `public/robots.txt` and `public/sitemap.xml` — update the sitemap URL if the domain changes.
 
 Use `docs/CONTENT-CHECKLIST.md` for the full content review. Deployment is documented in `docs/DEPLOYMENT.md`.
 

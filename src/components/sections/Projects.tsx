@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import { Info } from 'lucide-react'
 import type { Project, ProjectCategory } from '@/types/portfolio'
 import { projectCategoryOptions, projects } from '@/data/projects'
@@ -6,7 +6,10 @@ import { cn } from '@/lib/cn'
 import { Container } from '@/components/layout/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { ProjectCard } from '@/components/ui/ProjectCard'
-import { ProjectDetail } from '@/components/ui/ProjectDetail'
+
+const ProjectDetail = lazy(() =>
+  import('@/components/ui/ProjectDetail').then((module) => ({ default: module.ProjectDetail })),
+)
 
 type FilterValue = ProjectCategory | 'all'
 
@@ -80,7 +83,14 @@ export function Projects() {
         </div>
       </Container>
 
-      <ProjectDetail project={selectedProject} onClose={() => setSelectedProject(null)} />
+      {selectedProject ? (
+        <Suspense fallback={null}>
+          <ProjectDetail
+            project={selectedProject}
+            onClose={() => setSelectedProject(null)}
+          />
+        </Suspense>
+      ) : null}
     </section>
   )
 }
