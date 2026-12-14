@@ -19,6 +19,6 @@ export const profile: Profile = {
   avatarUrl: null,
   cvUrl: null,
   socials: [
-    { label: 'GitHub', url: 'https://github.com/Panda199332', icon: 'github' },
+    { label: 'GitHub', url: 'https://github.com/panoskrik', icon: 'github' },
   ],
 }
