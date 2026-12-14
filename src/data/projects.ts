@@ -258,6 +258,34 @@ export const projects: Project[] = [
       'Abstract illustration of connected nodes representing an AI-assisted workflow.',
   },
   {
+    slug: 'superagent',
+    title: 'SuperAgent',
+    category: 'ai',
+    type: 'real',
+    summary:
+      'LLM-driven browser automation with Playwright/CDP, structured Zod outputs, multi-provider models, MCP tool connections, custom actions, and action-cache replay for deterministic runs.',
+    impact:
+      'Adds deterministic replay to LLM-driven browser automation.',
+    problem:
+      'LLM-driven browser tasks can drift between runs and across model providers, which makes automation hard to reproduce.',
+    solution:
+      'Combines Playwright/CDP automation with structured Zod outputs, multi-provider models, MCP tool connections, custom actions, and an action cache with XPath replay and LLM fallback.',
+    features: [
+      'Natural-language page tasks via page.ai()',
+      'Multi-page agent sessions',
+      'MCP client for external tools',
+      'Action cache + XPath replay with LLM fallback',
+    ],
+    techStack: ['TypeScript', 'Playwright', 'CDP', 'Zod', 'MCP'],
+    role: 'Design, agent workflow, and tooling architecture.',
+    links: [
+      { label: 'GitHub', url: 'https://github.com/panoskrik/SuperAgent' },
+    ],
+    coverImage: '/images/superagent.svg',
+    coverAlt:
+      'Abstract illustration of an LLM browser agent moving through a page flow with tool connections and an action cache.',
+  },
+  {
     slug: 'community-automation-bot',
     title: 'Community Automation Bot',
     category: 'bots',
