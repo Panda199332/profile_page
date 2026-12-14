@@ -26,6 +26,8 @@ export const projects: Project[] = [
     type: 'real',
     summary:
       'An analytics interface for reviewing odds snapshots, visualizing line movement, and organizing market research.',
+    impact:
+      'Centralizes odds snapshots and line movement into a single review workspace.',
     problem:
       'Tracking odds movement across many events by hand makes it difficult to compare snapshots consistently and spot meaningful changes.',
     solution:
@@ -50,6 +52,8 @@ export const projects: Project[] = [
     type: 'real',
     summary:
       'A monitoring console that tracks in-play odds changes and queues notable moves for human review.',
+    impact:
+      'Surfaces in-play price shifts into a review queue before any action is taken.',
     problem:
       'In-play prices move quickly, making it difficult to notice and compare meaningful changes across several events at once.',
     solution:
@@ -79,6 +83,8 @@ export const projects: Project[] = [
     type: 'real',
     summary:
       'A pipeline for turning differently formatted odds exports into a consistent, validated research dataset.',
+    impact:
+      'Turns inconsistent source exports into one validated research dataset.',
     problem:
       'Odds data from multiple sources uses different team, market, and price formats, which makes comparison error-prone.',
     solution:
@@ -108,6 +114,8 @@ export const projects: Project[] = [
     type: 'real',
     summary:
       'A scanner that compares prices across multiple sources and flags market discrepancies for manual review.',
+    impact:
+      'Flags cross-source price discrepancies with source and timestamp context.',
     problem:
       'Price differences across markets and sources are hard to compare consistently, and a raw discrepancy does not account for limits and fees.',
     solution:
@@ -137,6 +145,8 @@ export const projects: Project[] = [
     type: 'real',
     summary:
       'A bot that ingests tipster signals and routes proposed bets across multiple betting sites with explicit stake rules and configurable execution modes.',
+    impact:
+      'Routes tipster signals across multiple sites under explicit stake limits.',
     problem:
       'Tipster signals arrive in different formats, and preparing and executing the same bet across multiple betting sites is repetitive and error-prone.',
     solution:
@@ -166,6 +176,8 @@ export const projects: Project[] = [
     type: 'real',
     summary:
       'An operations console for sportsbook live-data and placement APIs, with approval queues and audit logging. Includes Bet365 live-data and placement endpoint adapters.',
+    impact:
+      'Wraps live-data and placement APIs with approval, logging, and rate-limit guards.',
     problem:
       'Live odds and placement endpoints require careful handling of credentials, rate limits, request validation, and manual approval.',
     solution:
@@ -195,6 +207,8 @@ export const projects: Project[] = [
     type: 'real',
     summary:
       'A research workflow for probabilistic match modeling, calibration reporting, and comparison against simple baselines.',
+    impact:
+      'Compares models against baselines with calibration reported on time-based splits.',
     problem:
       'Match models are easy to overfit and difficult to evaluate honestly without time-based splits and calibration checks.',
     solution:
@@ -224,6 +238,8 @@ export const projects: Project[] = [
     type: 'real',
     summary:
       'An operating AI-assisted support workspace that answers from internal documentation with source citations and a review-first workflow.',
+    impact:
+      'Answers from internal docs with citations and a human review step.',
     problem:
       'Support teams need faster access to internal documentation without losing traceability or sending unverified answers.',
     solution:
@@ -248,6 +264,8 @@ export const projects: Project[] = [
     type: 'demo',
     summary:
       'A concept for a moderation and utility bot with slash commands, scheduled tasks, and clear permission boundaries.',
+    impact:
+      'Illustrates command-based moderation and scheduled community tasks.',
     problem:
       'Community tasks such as onboarding, reminders, and moderation queues are repetitive and easy to forget.',
     solution:
@@ -273,6 +291,8 @@ export const projects: Project[] = [
     type: 'demo',
     summary:
       'A responsive landing page concept focused on clear product messaging, accessible components, and a calm visual hierarchy.',
+    impact:
+      'Illustrates a focused, responsive landing page structure.',
     problem:
       'Product landing pages often bury the core value, overload the first screen, or break down on smaller viewports.',
     solution:

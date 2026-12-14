@@ -59,6 +59,23 @@ export function Services() {
                   ))}
                 </ul>
 
+                <div className="mt-5 border-t border-line/70 pt-4">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ice-500">
+                    Typical outcomes
+                  </p>
+                  <ul className="mt-2.5 space-y-1.5">
+                    {service.outcomes.map((outcome) => (
+                      <li key={outcome} className="flex items-start gap-2 text-sm text-ice-300">
+                        <span
+                          aria-hidden="true"
+                          className="mt-2 h-1 w-1 shrink-0 rounded-full bg-electric-400"
+                        />
+                        {outcome}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
                 {service.href ? (
                   <a
                     href={service.href}

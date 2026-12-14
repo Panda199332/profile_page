@@ -1,4 +1,5 @@
-import { Check, ExternalLink, Mail } from 'lucide-react'
+import { useState } from 'react'
+import { Check, Copy, ExternalLink, Mail } from 'lucide-react'
 import { profile } from '@/data/profile'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
@@ -12,6 +13,20 @@ const briefItems = [
 ]
 
 export function Contact() {
+  const email = profile.email
+  const [copied, setCopied] = useState(false)
+
+  const handleCopyEmail = async () => {
+    if (!email) return
+    try {
+      await navigator.clipboard.writeText(email)
+      setCopied(true)
+      window.setTimeout(() => setCopied(false), 2000)
+    } catch {
+      window.location.href = `mailto:${email}`
+    }
+  }
+
   return (
     <section id="contact" className="relative scroll-mt-20 overflow-hidden py-24 sm:py-28">
       <div
@@ -28,15 +43,28 @@ export function Contact() {
           />
 
           <div className="mt-8 rounded-2xl border border-line bg-ink-850/70 p-6">
-            {profile.email ? (
+            {email ? (
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ice-500">
                   Email
                 </p>
-                <Button href={`mailto:${profile.email}`} size="lg" className="mt-3">
-                  <Mail aria-hidden="true" size={18} />
-                  {profile.email}
-                </Button>
+                <div className="mt-3 flex flex-wrap items-center gap-2">
+                  <Button href={`mailto:${email}`} size="lg">
+                    <Mail aria-hidden="true" size={18} />
+                    {email}
+                  </Button>
+                  <Button variant="secondary" size="lg" onClick={handleCopyEmail}>
+                    {copied ? (
+                      <Check aria-hidden="true" size={18} />
+                    ) : (
+                      <Copy aria-hidden="true" size={18} />
+                    )}
+                    {copied ? 'Copied' : 'Copy email'}
+                  </Button>
+                  <span aria-live="polite" className="sr-only">
+                    {copied ? 'Email address copied to clipboard' : ''}
+                  </span>
+                </div>
               </div>
             ) : (
               <div className="flex items-start gap-3">

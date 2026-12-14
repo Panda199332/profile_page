@@ -13,6 +13,7 @@ export interface Project {
   category: ProjectCategory
   type: ProjectType
   summary: string
+  impact: string
   problem: string
   solution: string
   features: string[]
@@ -31,6 +32,7 @@ export interface Service {
   description: string
   icon: ServiceIcon
   capabilities: string[]
+  outcomes: string[]
   href?: string
 }
 

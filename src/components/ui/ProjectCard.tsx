@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, ExternalLink, Target } from 'lucide-react'
 import type { Project } from '@/types/portfolio'
 import { projectCategoryLabels } from '@/data/projects'
 import { Badge } from '@/components/ui/Badge'
@@ -15,7 +15,7 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
   const hiddenTechCount = project.techStack.length - visibleTech.length
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-ink-850/60 transition-colors hover:border-electric-500/40">
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-ink-850/60 transition-colors hover:border-electric-500/40 focus-within:border-electric-500/50 focus-within:bg-ink-800/70">
       <div className="relative aspect-[16/10] overflow-hidden border-b border-line bg-ink-900">
         <img
           src={project.coverImage}
@@ -40,7 +40,12 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
         <h3 className="mt-2 text-lg font-semibold tracking-tight text-ice-100">
           {project.title}
         </h3>
-        <p className="mt-2 flex-1 text-sm leading-6 text-ice-400">{project.summary}</p>
+        <p className="mt-2 text-sm leading-6 text-ice-400">{project.summary}</p>
+
+        <p className="mt-4 flex items-start gap-2 rounded-lg border border-line bg-ink-900/50 px-3 py-2 text-xs leading-5 text-ice-300">
+          <Target aria-hidden="true" size={14} className="mt-0.5 shrink-0 text-electric-400" />
+          <span>{project.impact}</span>
+        </p>
 
         <ul className="mt-4 flex flex-wrap gap-1.5">
           {visibleTech.map((tech) => (
@@ -58,7 +63,25 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
           ) : null}
         </ul>
 
-        <div className="mt-5">
+        {project.links.length > 0 ? (
+          <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+            {project.links.map((link) => (
+              <li key={`${link.label}-${link.url}`}>
+                <a
+                  href={link.url}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="inline-flex items-center gap-1 text-xs font-medium text-electric-300 transition-colors hover:text-electric-200"
+                >
+                  {link.label}
+                  <ExternalLink aria-hidden="true" size={12} />
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+
+        <div className="mt-5 flex-1 pt-1">
           <Button
             variant="secondary"
             onClick={() => onSelect(project)}

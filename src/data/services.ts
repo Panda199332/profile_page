@@ -13,6 +13,11 @@ export const services: Service[] = [
       'Machine learning models, evaluation, and calibration',
       'Guardrails, fallback handling, and human review',
     ],
+    outcomes: [
+      'Automated workflows that replace manual hand-offs',
+      'Agents with visible limits, logging, and review steps',
+      'Models evaluated against baselines before release',
+    ],
   },
   {
     title: 'Sports Betting Systems',
@@ -26,6 +31,11 @@ export const services: Service[] = [
       'Automated bet execution across multiple bookmakers',
       'Live odds collection, streaming, and historical storage',
     ],
+    outcomes: [
+      'Consistent odds data instead of scattered exports',
+      'Faster review of price and market changes',
+      'Bet routing under explicit stake and approval rules',
+    ],
   },
   {
     title: 'Full-Stack Web Development',
@@ -38,6 +48,10 @@ export const services: Service[] = [
       'Responsive and accessible layouts',
       'Performance and build hygiene',
     ],
+    outcomes: [
+      'Accessible, responsive interfaces with clean builds',
+      'Reusable components and maintainable data structures',
+    ],
   },
   {
     title: 'Custom Bots & API Integrations',
@@ -49,6 +63,10 @@ export const services: Service[] = [
       'Third-party API integrations',
       'Scheduled tasks and notifications',
       'Permission-aware commands and logging',
+    ],
+    outcomes: [
+      'Repetitive tasks handled with explicit permissions',
+      'Integrations with clear failure handling and logs',
     ],
   },
 ]

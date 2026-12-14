@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { Check, X } from 'lucide-react'
+import { Check, Target, X } from 'lucide-react'
 import type { Project } from '@/types/portfolio'
 import { projectCategoryLabels } from '@/data/projects'
 import { Badge } from '@/components/ui/Badge'
@@ -80,6 +80,11 @@ export function ProjectDetail({ project, onClose }: ProjectDetailProps) {
               {project.title}
             </h2>
             <p className="mt-3 text-pretty text-base leading-7 text-ice-400">{project.summary}</p>
+
+            <p className="mt-4 flex items-start gap-2 rounded-xl border border-line bg-ink-900/60 p-3 text-sm leading-6 text-ice-300">
+              <Target aria-hidden="true" size={16} className="mt-1 shrink-0 text-electric-400" />
+              <span>{project.impact}</span>
+            </p>
 
             <div className="mt-6 overflow-hidden rounded-xl border border-line bg-ink-900">
               <img
