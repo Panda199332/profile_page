@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react'
-import { ArrowRight, BrainCircuit, Check, Plug, ShieldCheck, Workflow } from 'lucide-react'
+import { ArrowRight, Bot, BrainCircuit, Check, ShieldCheck, Workflow } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
 import { SectionHeading } from '@/components/ui/SectionHeading'
@@ -10,28 +10,22 @@ const capabilities: Array<{
   icon: LucideIcon
 }> = [
   {
-    title: 'AI applications',
+    title: 'AI Automation / Integration',
     description:
-      'Assistants, internal tools, and document Q&A interfaces designed around a specific workflow.',
-    icon: BrainCircuit,
-  },
-  {
-    title: 'Workflow automation',
-    description:
-      'Multi-step automations with explicit inputs, review points, and logging instead of hidden actions.',
+      'Workflow automation and system integration — connecting models, tools, and business APIs with retries, fallbacks, and explicit review points.',
     icon: Workflow,
   },
   {
-    title: 'Model & API integration',
+    title: 'AI Agent Development',
     description:
-      'Model APIs, retrieval, and tool calls integrated with retries, fallbacks, and cost awareness.',
-    icon: Plug,
+      'Task-oriented agents with tool access, permission boundaries, logging, and human approval for sensitive or irreversible actions.',
+    icon: Bot,
   },
   {
-    title: 'Evaluation & guardrails',
+    title: 'AI Machine Learning',
     description:
-      'Prompt evaluation, source citations, and failure handling so limits stay visible to the user.',
-    icon: ShieldCheck,
+      'Model training, evaluation, and calibration against baselines, with time-based validation and honest reporting of limits.',
+    icon: BrainCircuit,
   },
 ]
 
@@ -44,11 +38,12 @@ const workflow = [
 ]
 
 const applicationAreas = [
-  'AI assistants and internal tools',
-  'Document Q&A with source citations',
-  'Multi-step workflow automation',
-  'Model, retrieval, and tool API integration',
-  'Evaluation harnesses and fallback paths',
+  'AI workflow automation and system integration',
+  'Model, retrieval, and tool API connections',
+  'Task-oriented agents with tool access',
+  'Permission boundaries and approval queues',
+  'Machine learning models and calibration',
+  'Evaluation harnesses and baseline comparisons',
 ]
 
 const boundaries = [
@@ -64,12 +59,12 @@ export function AIDevelopment() {
     <section id="ai" className="scroll-mt-20 border-b border-line/50 py-24 sm:py-28">
       <Container>
         <SectionHeading
-          eyebrow="AI development"
-          title="AI applications with guardrails, not hype"
-          description="A dedicated area for AI development: assistants, automation, model integration, and evaluation. The focus is useful software with visible limits, review steps, and explicit failure handling."
+          eyebrow="AI engineering"
+          title="AI automation, agents, and machine learning"
+          description="Three connected areas: AI automation and integration, AI agent development, and AI machine learning. The focus is useful software with visible limits, review steps, and explicit failure handling."
         />
 
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-12 grid gap-4 sm:grid-cols-3">
           {capabilities.map((capability) => (
             <li
               key={capability.title}

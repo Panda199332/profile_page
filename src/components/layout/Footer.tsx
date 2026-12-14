@@ -5,7 +5,7 @@ import { Container } from '@/components/layout/Container'
 const footerLinks = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
-  { label: 'AI Development', href: '#ai' },
+  { label: 'AI Engineering', href: '#ai' },
   { label: 'Sports Betting Systems', href: '#sports' },
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
@@ -37,9 +37,9 @@ export function Footer() {
               <span className="text-sm font-semibold text-ice-100">{profile.name}</span>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-6 text-ice-400">
-              AI engineering and sports betting automation — prediction and valuebet engines,
-              automated bookmaker bots, live odds data pipelines, and API integrations — with clear
-              interfaces and maintainable code.
+              AI automation and integration, AI agent development, machine learning, and sports
+              betting automation — prediction and valuebet engines, automated bookmaker bots, and
+              live odds data pipelines, with clear interfaces and maintainable code.
             </p>
           </div>
 

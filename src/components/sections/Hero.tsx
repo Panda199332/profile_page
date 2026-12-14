@@ -1,14 +1,14 @@
-import { ArrowRight, BarChart3, BrainCircuit, Code, ShieldCheck, Target } from 'lucide-react'
+import { ArrowRight, BarChart3, Bot, BrainCircuit, ShieldCheck, Workflow } from 'lucide-react'
 import { profile } from '@/data/profile'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/layout/Container'
 
 const focusAreas = [
-  { label: 'AI engineering', icon: BrainCircuit },
+  { label: 'AI automation & integration', icon: Workflow },
+  { label: 'AI agent development', icon: Bot },
+  { label: 'AI machine learning', icon: BrainCircuit },
   { label: 'Sports betting automation', icon: BarChart3 },
-  { label: 'Prediction models', icon: Target },
-  { label: 'API integrations', icon: Code },
 ]
 
 export function Hero() {

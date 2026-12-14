@@ -2,16 +2,16 @@ import type { Service } from '@/types/portfolio'
 
 export const services: Service[] = [
   {
-    title: 'AI Development',
+    title: 'AI Engineering',
     description:
-      'AI applications, automation workflows, model integration, and evaluation — with human review where it matters.',
+      'AI automation and integration, AI agent development, and machine learning — with evaluation, guardrails, and human review where it matters.',
     icon: 'ai',
     href: '#ai',
     capabilities: [
-      'AI applications, assistants, and internal tools',
-      'Workflow automation with human review',
-      'Model, retrieval, and tool API integration',
-      'Evaluation, guardrails, and fallback handling',
+      'AI automation and system integration',
+      'AI agent development with tool use and permissions',
+      'Machine learning models, evaluation, and calibration',
+      'Guardrails, fallback handling, and human review',
     ],
   },
   {
