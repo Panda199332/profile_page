@@ -265,7 +265,7 @@ export const projects: Project[] = [
     summary:
       'LLM-driven browser automation with Playwright/CDP, structured Zod outputs, multi-provider models, MCP tool connections, custom actions, and action-cache replay for deterministic runs.',
     impact:
-      'Adds deterministic replay to LLM-driven browser automation.',
+      'Makes browser agent runs repeatable via cached action replay and model fallback.',
     problem:
       'LLM-driven browser tasks can drift between runs and across model providers, which makes automation hard to reproduce.',
     solution:
