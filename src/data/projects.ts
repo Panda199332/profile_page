@@ -228,26 +228,25 @@ export const projects: Project[] = [
     slug: 'ai-support-workflow',
     title: 'AI Support Workflow Assistant',
     category: 'ai',
-    type: 'demo',
+    type: 'real',
     summary:
-      'A concept workspace for an AI-assisted support assistant with source citations and a review-first workflow.',
+      'An operating AI-assisted support workspace that answers from internal documentation with source citations and a review-first workflow.',
     problem:
       'Support teams need faster access to internal documentation without losing traceability or sending unverified answers.',
     solution:
-      'The concept combines a conversation panel, retrieved source references, and a human review step before any response is used.',
+      'The workspace combines a conversation panel, retrieved source references, and a human review step before any response is sent.',
     features: [
-      'Conversation and source-citation layout',
-      'Prompt template library concept',
+      'Conversation and source-citation interface',
+      'Prompt template library',
       'Confidence and review indicators',
-      'Evaluation checklist structure',
+      'Evaluation checklist and review workflow',
     ],
     techStack: ['React', 'TypeScript', 'AI API integration', 'Retrieval workflow'],
-    role: 'Concept design, workflow mapping, and interface prototyping.',
+    role: 'Design, workflow mapping, and interface implementation.',
     links: [],
     coverImage: '/images/ai-workflow.svg',
     coverAlt:
       'Abstract illustration of connected nodes representing an AI-assisted workflow.',
-    disclaimer: demoDisclaimer,
   },
   {
     slug: 'community-automation-bot',

@@ -158,8 +158,8 @@ export function AIDevelopment() {
 
         <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-line bg-ink-850/50 p-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-xl text-sm leading-6 text-ice-400">
-            The project gallery includes an AI support workflow concept, labelled{' '}
-            <span className="font-medium text-amber-200">DEMO CONCEPT</span>.
+            An operating AI support workflow is featured in the project gallery, labelled{' '}
+            <span className="font-medium text-emerald-200">REAL PROJECT</span>.
           </p>
           <Button href="#projects">
             View AI concepts
