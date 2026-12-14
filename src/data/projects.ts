@@ -175,7 +175,12 @@ export const projects: Project[] = [
       'Web platform',
     ],
     role: 'Service platform, API integration, and website development.',
-    links: [],
+    links: [
+      {
+        label: 'Website',
+        url: 'https://betgate365.com/',
+      },
+    ],
     coverImage: '/images/betgate365.svg',
     coverAlt:
       'Abstract illustration of BetGate365 exposing bet placement and live sports data through an HTTP API.',
