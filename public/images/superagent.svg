@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="SuperAgent browser automation illustration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="SuperAgent AI browser agent illustration">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#060b16"/>
@@ -20,7 +20,7 @@
   <rect x="70" y="70" width="1060" height="610" rx="24" fill="#080e1a" fill-opacity="0.8" stroke="#94a3b8" stroke-opacity="0.18"/>
   <rect x="960" y="100" width="140" height="34" rx="17" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-opacity="0.35"/>
   <text x="982" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#34d399">REAL PROJECT</text>
-  <text x="110" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">BROWSER AUTOMATION</text>
+  <text x="110" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">AI BROWSER AGENT</text>
   <text x="110" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" fill="#f1f5f9">SuperAgent</text>
   <text x="110" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">Natural-language tasks, structured outputs, deterministic replay</text>
 

@@ -263,7 +263,7 @@ export const projects: Project[] = [
     category: 'ai',
     type: 'real',
     summary:
-      'LLM-driven browser automation with Playwright/CDP, structured Zod outputs, multi-provider models, MCP tool connections, custom actions, and action-cache replay for deterministic runs.',
+      'An AI browser agent for LLM-driven automation with Playwright/CDP, structured Zod outputs, multi-provider models, MCP tool connections, custom actions, and action-cache replay for deterministic runs.',
     impact:
       'Makes browser agent runs repeatable via cached action replay and model fallback.',
     problem:
@@ -277,13 +277,13 @@ export const projects: Project[] = [
       'Action cache + XPath replay with LLM fallback',
     ],
     techStack: ['TypeScript', 'Playwright', 'CDP', 'Zod', 'MCP'],
-    role: 'Design, agent workflow, and tooling architecture.',
+    role: 'AI agent design, workflow, and tooling architecture.',
     links: [
       { label: 'GitHub', url: 'https://github.com/panoskrik/SuperAgent' },
     ],
     coverImage: '/images/superagent.svg',
     coverAlt:
-      'Abstract illustration of an LLM browser agent moving through a page flow with tool connections and an action cache.',
+      'Abstract illustration of an AI browser agent moving through a page flow with tool connections and an action cache.',
   },
   {
     slug: 'community-automation-bot',
